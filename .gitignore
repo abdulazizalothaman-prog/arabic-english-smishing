@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+data/private/*
+!data/private/.gitkeep
+results/*
+!results/.gitkeep
+models/*
+!models/.gitkeep
+*.joblib
+*.pt
+*.safetensors

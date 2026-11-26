@@ -1,0 +1,17 @@
+Python 3.13.5
+Linux 6.18.57 x86_64
+Architecture:                            x86_64
+CPU(s):                                  5
+Model name:                              INTEL(R) XEON(R) PLATINUM 8573C
+               total        used        free      shared  buff/cache   available
+Mem:           5.8Gi       1.1Gi       4.8Gi        12Ki        60Mi       4.7Gi
+joblib==1.5.3
+numpy==2.3.5
+pandas==2.2.3
+python-dateutil==2.9.0.post0
+pytz==2026.2
+scikit-learn==1.8.0
+scipy==1.17.0
+six==1.17.0
+threadpoolctl==3.6.0
+tzdata==2026.2
