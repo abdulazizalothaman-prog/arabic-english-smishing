@@ -1,6 +1,0 @@
-train {'rows': 28, 'groups': 28, 'label_counts': {'0': 14, '1': 14}}
-validation {'rows': 6, 'groups': 6, 'label_counts': {'0': 3, '1': 3}}
-test {'rows': 6, 'groups': 6, 'label_counts': {'0': 3, '1': 3}}
-validation {"rows": 6, "groups": 6, "label_counts": {"0": 3, "1": 3}, "accuracy": 0.8333333333333334, "precision": 0.75, "recall": 1.0, "f1": 0.8571428571428571, "false_positive_rate": 0.3333333333333333, "confusion_matrix": [[2, 1], [0, 3]], "batch_inference_seconds": 0.0013902999999118038}
-test {"rows": 6, "groups": 6, "label_counts": {"0": 3, "1": 3}, "accuracy": 1.0, "precision": 1.0, "recall": 1.0, "f1": 1.0, "false_positive_rate": 0.0, "confusion_matrix": [[3, 0], [0, 3]], "batch_inference_seconds": 0.001091045000066515}
-SUCCESS: metrics, predictions, split manifests, and model saved.

@@ -1,73 +1,292 @@
-import argparse, json, platform, sys, time
+import pandas as pd
+import re
+import joblib
+import time
+
 from pathlib import Path
-import joblib, numpy as np, pandas as pd, sklearn
 from sklearn.model_selection import train_test_split
-from sklearn.pipeline import Pipeline
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
-from sklearn.metrics import accuracy_score, precision_recall_fscore_support, confusion_matrix
+from sklearn.pipeline import Pipeline
+from sklearn.metrics import (
+    classification_report,
+    confusion_matrix,
+    accuracy_score
+)
 
-p=argparse.ArgumentParser()
-p.add_argument('--data', required=True)
-p.add_argument('--out', default='results')
-p.add_argument('--seed', type=int, default=42)
-p.add_argument('--external', help='Optional independent labeled CSV (same required columns)')
-p.add_argument('--challenge', help='Optional obfuscated held-out CSV with the same test group IDs, labels and per-group row counts')
-a=p.parse_args()
-out=Path(a.out); out.mkdir(parents=True, exist_ok=True)
+# 1. Load dataset
 
-def load(path):
-    d=pd.read_csv(path, dtype={'text':str,'group_id':str}, keep_default_na=False)
-    required={'text','label','group_id'}
-    if not required.issubset(d.columns): raise ValueError('Required columns: text,label,group_id')
-    if not d.label.isin([0,1]).all() or set(d.label)!={0,1}: raise ValueError('Both integer labels 0 and 1 required')
-    if d.text.str.strip().eq('').any() or d.group_id.str.strip().eq('').any(): raise ValueError('Blank message or group ID')
-    if d.groupby('group_id').label.nunique().max()>1: raise ValueError('Each source-message group must have one label')
-    d['canonical']=d.text.str.strip().str.replace(r'\s+',' ',regex=True).str.casefold()
-    if d.groupby('canonical').group_id.nunique().max()>1: raise ValueError('Duplicate texts across groups; reconcile group IDs')
-    return d.drop_duplicates(subset='canonical').copy()
+BASE_DIR = Path(__file__).resolve().parent.parent
 
-def split(d):
-    g=d[['group_id','label']].drop_duplicates()
-    tr, rem=train_test_split(g,test_size=.30,random_state=a.seed,stratify=g.label)
-    va, te=train_test_split(rem,test_size=.50,random_state=a.seed,stratify=rem.label)
-    return [d[d.group_id.isin(x.group_id)].copy() for x in (tr,va,te)]
+df = pd.read_csv(
+    BASE_DIR / "data/private/apg_arabic_seven_patterns_clean.csv"
+)
 
-def stats(d):
-    return {'rows':len(d),'groups':int(d.group_id.nunique()),'label_counts':{str(k):int(v) for k,v in d.label.value_counts().items()}}
+df.columns = df.columns.str.strip().str.lower()
 
-def evaluate(name,d,model):
-    t=time.perf_counter(); pred=model.predict(d.text); elapsed=time.perf_counter()-t
-    pr,re,f1,_=precision_recall_fscore_support(d.label,pred,average='binary',pos_label=1,zero_division=0)
-    tn,fp,fn,tp=confusion_matrix(d.label,pred,labels=[0,1]).ravel()
-    r={**stats(d),'accuracy':accuracy_score(d.label,pred),'precision':pr,'recall':re,'f1':f1,'false_positive_rate':float(fp/(fp+tn)) if fp+tn else None,'confusion_matrix':[[int(tn),int(fp)],[int(fn),int(tp)]],'batch_inference_seconds':elapsed}
-    d.drop(columns='canonical').assign(predicted=pred).to_csv(out/f'{name}_predictions.csv',index=False)
-    if 'pattern' in d.columns:
-        rows=[]
-        for pattern, ix in d.groupby('pattern').indices.items():
-            yy=d.label.iloc[ix]; pp=pred[ix]
-            pv,rv,fv,_=precision_recall_fscore_support(yy,pp,average='binary',zero_division=0)
-            rows.append({'pattern':pattern,'rows':len(ix),'phishing_count':int(yy.sum()),'precision':pv,'recall':rv,'f1':fv})
-        pd.DataFrame(rows).to_csv(out/f'{name}_patterns.csv',index=False)
-    print(name,json.dumps(r)); return r
+# 2. Clean dataset
 
-d=load(a.data); tr,va,te=split(d)
-assert not (set(tr.group_id)&set(va.group_id) or set(tr.group_id)&set(te.group_id) or set(va.group_id)&set(te.group_id))
-for name,part in [('train',tr),('validation',va),('test',te)]:
-    print(name,stats(part)); part.drop(columns='canonical').to_csv(out/f'{name}_split.csv',index=False)
-model=Pipeline([('tfidf',TfidfVectorizer(analyzer='char',ngram_range=(2,5),max_features=30000)),('classifier',LogisticRegression(solver='liblinear',C=1.0,max_iter=1000,class_weight='balanced',random_state=a.seed))])
-t=time.perf_counter(); model.fit(tr.text,tr.label); fit=time.perf_counter()-t
-results={'environment':{'python':sys.version.split()[0],'os':platform.platform(),'scikit_learn':sklearn.__version__,'pandas':pd.__version__,'numpy':np.__version__,'joblib':joblib.__version__},'seed':a.seed,'dataset':stats(d),'train':stats(tr),'fit_seconds':fit,'validation':evaluate('validation',va,model),'test':evaluate('test',te,model)}
-if a.external:
-    ext=load(a.external)
-    if set(ext.canonical)&set(d.canonical) or set(ext.group_id)&set(d.group_id): raise ValueError('External overlap detected; check globally unique groups')
-    results['external']=evaluate('external',ext,model)
-if a.challenge:
-    ch=load(a.challenge)
-    if not ch.groupby(['group_id','label']).size().sort_index().equals(te.groupby(['group_id','label']).size().sort_index()): raise ValueError('Challenge must match test group IDs, labels and group sizes')
-    if set(ch.canonical)&set(pd.concat([tr,va]).canonical): raise ValueError('Challenge overlaps training or validation text')
-    results['challenge']=evaluate('challenge',ch,model)
-    results['f1_degradation']=results['test']['f1']-results['challenge']['f1']
-(out/'metrics.json').write_text(json.dumps(results,indent=2),encoding='utf-8')
-joblib.dump(model,out/'model.joblib')
-print('SUCCESS: metrics, predictions, split manifests, and model saved.')
+df["label"] = df["label"].astype("string").str.strip().str.lower()
+
+df["label"] = df["label"].map({
+    "ham": 0,
+    "0": 0,
+    "0.0": 0,
+    "smishing": 1,
+    "1": 1,
+    "1.0": 1
+})
+
+df = df.dropna(subset=["label", "source_id"]).copy()
+df["label"] = df["label"].astype(int)
+
+df["text"] = df["text"].fillna("").astype(str).str.strip()
+df = df[df["text"] != ""].copy()
+
+# Remove duplicates and conflicting labels
+
+df["key"] = df["text"].apply(
+    lambda x: re.sub(r"\s+", " ", x.casefold()).strip()
+)
+
+df = df[df.groupby("key")["label"].transform("nunique") == 1]
+
+df = df.drop_duplicates(subset=["key"])
+
+print("Total messages:", len(df))
+print("Original messages:", df["source_id"].nunique())
+
+print("\nLabel distribution:")
+print(df["label"].value_counts())
+
+# 3. Split dataset by source_id
+
+assert df.groupby("source_id")["label"].nunique().eq(1).all()
+
+groups = df[["source_id", "label"]].drop_duplicates()
+
+# Training: 36 original messages
+# Holdout: 10 original messages
+
+train, hold = train_test_split(
+    groups,
+    test_size=10,
+    random_state=42,
+    stratify=groups["label"]
+)
+
+# Validation: 4 original messages
+# Testing: 6 original messages
+
+val, test = train_test_split(
+    hold,
+    test_size=6,
+    random_state=42,
+    stratify=hold["label"]
+)
+
+train_df = df[df["source_id"].isin(train["source_id"])]
+val_df = df[df["source_id"].isin(val["source_id"])]
+test_df = df[df["source_id"].isin(test["source_id"])]
+
+X_train, y_train = train_df["text"], train_df["label"]
+X_val, y_val = val_df["text"], val_df["label"]
+X_test, y_test = test_df["text"], test_df["label"]
+
+# 4. Check data leakage
+
+train_ids = set(train_df["source_id"])
+val_ids = set(val_df["source_id"])
+test_ids = set(test_df["source_id"])
+
+assert not train_ids.intersection(test_ids)
+assert not train_ids.intersection(val_ids)
+assert not val_ids.intersection(test_ids)
+
+assert train_ids | val_ids | test_ids == set(df["source_id"])
+
+print("\nSource ID overlap: 0")
+print("No source-level data leakage detected")
+
+print("\nTraining messages:", len(X_train))
+print("Validation messages:", len(X_val))
+print("Testing messages:", len(X_test))
+
+print("\nTraining label distribution:")
+print(y_train.value_counts())
+
+# 5. Build Balanced Logistic Regression model
+
+model = Pipeline([
+    ("tfidf", TfidfVectorizer(
+        ngram_range=(1, 2),
+        max_features=10000,
+        lowercase=True
+    )),
+
+    ("logreg", LogisticRegression(
+        max_iter=1000,
+        C=1.0,
+        random_state=42,
+        solver="lbfgs",
+        class_weight="balanced"
+    ))
+])
+
+# 6. Train model and measure training time
+
+start = time.perf_counter()
+
+model.fit(X_train, y_train)
+
+training_time = time.perf_counter() - start
+
+# Verify model configuration
+
+print("\n=== MODEL CONFIGURATION ===")
+
+print("Class Weight:",
+      model.named_steps["logreg"].class_weight)
+
+print("Max Iterations:",
+      model.named_steps["logreg"].max_iter)
+
+print("Random State:",
+      model.named_steps["logreg"].random_state)
+
+print("Solver:",
+      model.named_steps["logreg"].solver)
+
+# 7. Predict
+
+train_pred = model.predict(X_train)
+val_pred = model.predict(X_val)
+
+# Measure testing prediction time
+
+start = time.perf_counter()
+
+test_pred = model.predict(X_test)
+
+prediction_time = time.perf_counter() - start
+
+# 8. Compare accuracy
+
+print("\n=== MODEL ACCURACY ===")
+
+print("Training Accuracy:",
+      accuracy_score(y_train, train_pred))
+
+print("Validation Accuracy:",
+      accuracy_score(y_val, val_pred))
+
+print("Testing Accuracy:",
+      accuracy_score(y_test, test_pred))
+
+# 9. Classification report
+
+print("\n=== CLASSIFICATION REPORT ===")
+
+print(classification_report(
+    y_test,
+    test_pred,
+    labels=[0, 1],
+    target_names=["Legitimate", "Phishing"],
+    zero_division=0
+))
+
+# 10. Confusion matrix
+
+cm = confusion_matrix(
+    y_test,
+    test_pred,
+    labels=[0, 1]
+)
+
+tn, fp, fn, tp = cm.ravel()
+
+print("\n=== CONFUSION MATRIX ===")
+print(cm)
+
+print("True Negative:", tn)
+print("False Positive:", fp)
+print("False Negative:", fn)
+print("True Positive:", tp)
+
+fpr = fp / (fp + tn) if fp + tn else float("nan")
+fnr = fn / (fn + tp) if fn + tp else float("nan")
+
+print("False Positive Rate:", fpr)
+print("False Negative Rate:", fnr)
+
+# 11. Evaluate each language pattern
+
+results = test_df.copy()
+
+results["prediction"] = test_pred
+
+results["phishing_score"] = model.predict_proba(X_test)[:, 1]
+
+results["correct"] = (
+    results["label"] == results["prediction"]
+)
+
+print("\n=== ACCURACY BY LANGUAGE PATTERN ===")
+
+print(results.groupby("pattern")["correct"].mean() * 100)
+
+# 12. Save results and model
+
+results_dir = BASE_DIR / "results"
+models_dir = BASE_DIR / "models"
+
+results_dir.mkdir(exist_ok=True)
+models_dir.mkdir(exist_ok=True)
+
+results.to_csv(
+    results_dir / "balanced_test_predictions.csv",
+    index=False,
+    encoding="utf-8-sig"
+)
+
+model_path = models_dir / "balanced_model.joblib"
+
+joblib.dump(model, model_path)
+
+print("\nBalanced model and results saved successfully.")
+
+# 13. Computational performance
+
+model_size = model_path.stat().st_size / 1024
+
+print("\n=== COMPUTATIONAL PERFORMANCE ===")
+
+print(f"Training Time: {training_time:.6f} seconds")
+
+print(f"Prediction Time: {prediction_time:.6f} seconds")
+
+print(f"Average Time per SMS: "
+      f"{prediction_time / len(X_test) * 1000:.6f} ms")
+
+print(f"Model Size: {model_size:.2f} KiB")
+
+print("Training Device: CPU")
+
+# 14. Error analysis
+
+errors = results[results["correct"] == False]
+
+print("\n=== ERROR ANALYSIS ===")
+
+print(errors[[
+    "pattern",
+    "label",
+    "prediction",
+    "phishing_score"
+]])
+
+errors.to_csv(
+    results_dir / "misclassified.csv",
+    index=False,
+    encoding="utf-8-sig"
+)
