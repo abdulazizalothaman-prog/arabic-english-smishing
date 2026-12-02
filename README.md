@@ -54,3 +54,5 @@ The 14 controls (TC05–TC18) are handcrafted scenario descriptions, not indepen
 
 Broader authorized data, word/character features, Arabic-aware preprocessing and robustness evaluation.
 
+
+The project focuses on multilingual smishing detection.
