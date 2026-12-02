@@ -1,13 +1,26 @@
 # Dataset documentation
 
-Input: `apg_arabic_seven_patterns_clean.csv` (restricted research material).
+**Source:** [APG — Arabic Phishing Guard](https://github.com/hashme-husban/APG-Arabic-Phishing-Guard). The local research file is `apg_seven_patterns_140rows_features.csv`, derived from 20 APG source records and expanded into seven synthetic language conditions. Labels are inherited and provisional; independent adjudication is not established.
 
-The supplied input was checked: 322 rows, 46 source IDs, 245 legitimate and 77 phishing. Seven language conditions each have 46 rows: ORIGINAL, EN_ONLY, AR_EN, AR_WITH_EN_TERM, SAUDI_DIALECT, SAUDI_AR_EN, SAUDI_AR_WITH_EN_TERM. Labels are 0 = legitimate; 1 = phishing. Variants of the same source are not independent observations. Source labels are provisional, not independently adjudicated.
+| Pattern | Legitimate | Phishing | Total |
+|---|---:|---:|---:|
+| ORIGINAL | 9 | 11 | 20 |
+| EN_ONLY | 9 | 11 | 20 |
+| AR_EN | 9 | 11 | 20 |
+| AR_WITH_EN_TERM | 9 | 11 | 20 |
+| SAUDI_DIALECT | 9 | 11 | 20 |
+| SAUDI_AR_EN | 9 | 11 | 20 |
+| SAUDI_AR_WITH_EN_TERM | 9 | 11 | 20 |
+| Total | 63 | 77 | 140 |
 
-Dataset sources: APG Arabic Phishing Guard (https://github.com/hashme-husban/APG-Arabic-Phishing-Guard) and team-supplied Arabic_Spam_test.csv (original publication details pending). Generic unverified spam was not automatically labeled phishing. License and permission verification remains outstanding for both sources and derived texts. No license is asserted by this package.
+`label=0` means legitimate and `label=1` means phishing. Columns: `text`, `label`, `attack_type`, `pattern`, `source_id`, `URL`, `EMAIL`, `PHONE`. Only `text` enters the model. Source IDs are used for grouping. The structured feature columns and attack type are not predictors.
 
-Known bias: all 77 positive variants originate from APG and contain URLs; 49 legitimate variants contain URLs. Source and URL bias may contribute to failure on unfamiliar scenarios. The structured URL, EMAIL and PHONE fields are not used as model inputs. The text field can still contain these tokens.
+| Split | Source messages | Variants |
+|---|---:|---:|
+| Training | 10 | 70 |
+| Validation | 4 | 28 |
+| Test | 6 | 42 |
 
-The private input, learned model, raw predictions and error text must not be publicly redistributed without authorization. The included 14 synthetic controls are separate from training and contain no active phishing URLs or real contact details. They are scenario checks, not a real-world benchmark.
+All 77 phishing variants have URLs; none of the 63 legitimate variants do. No records have positive EMAIL or PHONE indicators. This perfect URL/class association and the small number of source texts limit validity. Language variants are related, not independent messages. Zero source-ID overlap is not proof of zero campaign overlap.
 
-The dataset supports multilingual SMS classification.
+Treat the input and full generated predictions as restricted research material. Do not redistribute without verified permissions. The dataset's SHA-256 is `316ba18f17e22009eb88520cc22f173260b5711ea0ec90d2f8d780a0c5850a70`.
