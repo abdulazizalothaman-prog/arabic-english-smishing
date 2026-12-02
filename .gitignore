@@ -22,3 +22,5 @@ misclassified.csv
 source_split.csv
 
 # Keep private data and generated artifacts local
+
+# Exclude private data and generated artifacts
