@@ -1,27 +1,26 @@
 # Reproducible setup
 
-Run all commands from the repository root. Install Python 3.13.5 and create a virtual environment:
+Run from the repository root using Python 3.13.5:
 
 ```powershell
 py -3.13 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
 
-For Linux, use `python3 -m venv .venv`, then `.venv/bin/python` in place of the Windows executable. The included requirements pin the experiment libraries; they are not a full platform-specific lockfile.
+For Linux, use `python3 -m venv .venv` and `.venv/bin/python` in place of the Windows executable. Requirements pin the experiment libraries, not every transitive dependency.
 
-Obtain the authorized private input CSV. Do not publish it. Required columns are `text`, `label`, `source_id`, `pattern`. Exact input SHA-256: `31ef7483dea316f14ba64b7bdb6e6882fb75ae63cd0375f2eae10156d79a4866`.
+Place the authorized input at `data/private/apg_seven_patterns_140rows_features.csv`. Required model/evaluation columns are `text`, `label`, `source_id`, and `pattern`.
 
 ```powershell
-Get-FileHash data/private/apg_arabic_seven_patterns_clean.csv -Algorithm SHA256
-.\.venv\Scripts\python.exe src\baseline.py --compare 2>&1 | Tee-Object -FilePath results\baseline.log
+Get-FileHash data/private/apg_seven_patterns_140rows_features.csv -Algorithm SHA256
+.\.venv\Scripts\python.exe src\baseline.py 2>&1 | Tee-Object -FilePath results\baseline.log
 .\.venv\Scripts\python.exe tests\run_controls.py 2>&1 | Tee-Object -FilePath results\controls.log
+.\.venv\Scripts\python.exe -m pip freeze | Set-Content results\requirements-lock.txt
 git rev-parse HEAD
 ```
 
-Expected: 322 rows, 46 sources, 252/28/42 rows (36/4/6 sources), zero source ID overlap; balanced held-out matrix [[35,0],[1,6]], controlled matrix [[7,0],[7,0]]. Unweighted multilingual reference matrix [[35,0],[5,2]]. Timing may differ by hardware and run.
+Expected SHA-256: `316ba18f17e22009eb88520cc22f173260b5711ea0ec90d2f8d780a0c5850a70`.
 
-Configuration and environment are recorded in `results/metrics.json`; full predictions, source assignments, error rows and model remain private. `results/controls_metrics.json` and `results/multilingual_controls_results.csv` summarize the controlled tests. FAIL on positive cases is a documented baseline limitation, not a script execution error.
+Expected: 140 messages, 20 source IDs, zero source-ID overlap; 70/28/42 rows (10/4/6 sources). Training accuracy 100%, validation 96.43%, test 97.62%; matrix `[[20,1],[0,21]]`. Controls: 10/14 pass, accuracy 71.43%, matrix `[[4,3],[1,6]]`. Timing and model size may vary by platform.
 
-The split uses fixed source-level stratification (10 holdout sources; then 6 test and 4 validation; random_state=42). This code removes the Colab state reuse branch and does not fit TF-IDF outside training. No links are visited and no external inference service is contacted.
-
-Use the specified dependencies to reproduce the baseline.
+The split is fixed by source ID (10 holdout sources, then 6 test and 4 validation, stratified using seed 42). TF-IDF is fitted on training only. Full predictions, model files, error rows and split assignments stay local; aggregate metrics are generated in `results/`. The tests load only a trusted locally generated model. No SMS links are visited.
