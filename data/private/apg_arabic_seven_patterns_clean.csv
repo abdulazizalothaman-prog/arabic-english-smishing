@@ -1,0 +1,366 @@
+﻿text,label,attack_type,pattern,source_id,URL,EMAIL,PHONE,data_source,source_label,label_status
+تم حجز القاعة باسم الفريق يوم 10/06/2026 الساعة 10:15 صباحاً. The discussion will take place in the booked room.,0,normal,AR_EN,APG_001,no,no,no,APG,0,existing_apg_label
+تم حجز القاعة باسم الفريق يوم 10/06/2026 الساعة 10:15 صباحاً لعقد الـ Discussion.,0,normal,AR_WITH_EN_TERM,APG_001,no,no,no,APG,0,existing_apg_label
+مرحباً، لدي ملاحظتان على التقرير. Let us discuss them after 4:45 PM.,0,normal,AR_EN,APG_002,no,no,no,APG,0,existing_apg_label
+مرحباً، لدي ملاحظتان على الـ Report، نناقشهما بعد الساعة 4:45 مساءً.,0,normal,AR_WITH_EN_TERM,APG_002,no,no,no,APG,0,existing_apg_label
+فرصة توظيف عاجلة للطلاب والخريجين. The message requests registration and a small application fee at http://otp-gate.info/secure,1,job,AR_EN,APG_003,yes,no,no,APG,1,existing_apg_label
+فرصة توظيف عاجلة للطلاب والخريجين، المقابلة بعد التسجيل ودفع رسوم الـ Application عبر http://otp-gate.info/secure,1,job,AR_WITH_EN_TERM,APG_003,yes,no,no,APG,1,existing_apg_label
+وصلت شحنتك من المتجر الرسمي إلى الفرع. Pickup is available today until 3:45 PM.,0,normal,AR_EN,APG_004,no,no,no,APG,0,existing_apg_label
+وصلت شحنتك من المتجر الرسمي إلى الفرع، وخدمة Pickup متاحة اليوم حتى الساعة 3:45 مساءً.,0,normal,AR_WITH_EN_TERM,APG_004,no,no,no,APG,0,existing_apg_label
+فشل الدفع بسبب خطأ أمني. The message requests re-entry of information within 10 minutes at http://auth-center.net/review,1,payment,AR_EN,APG_005,yes,no,no,APG,1,existing_apg_label
+فشل الدفع بسبب خطأ أمني، وتطلب الرسالة إعادة إدخال معلومات الـ Payment خلال 10 دقائق عبر http://auth-center.net/review,1,payment,AR_WITH_EN_TERM,APG_005,yes,no,no,APG,1,existing_apg_label
+يوجد خصم حقيقي على الكتب من صيدلية الحي. The discount lasts until the end of the month.,0,normal,AR_EN,APG_006,no,no,no,APG,0,existing_apg_label
+يوجد Discount حقيقي على الكتب من صيدلية الحي حتى نهاية الشهر.,0,normal,AR_WITH_EN_TERM,APG_006,no,no,no,APG,0,existing_apg_label
+تنبيه تقني: حسابك على السحابة مخترق. The message requests downloading a repair application within 6 hours from http://account-safe.site/review,1,technical_support,AR_EN,APG_007,yes,no,no,APG,1,existing_apg_label
+تنبيه تقني: حسابك على الـ Cloud مخترق، وتطلب الرسالة تنزيل تطبيق إصلاح خلال 6 ساعات من http://account-safe.site/review,1,technical_support,AR_WITH_EN_TERM,APG_007,yes,no,no,APG,1,existing_apg_label
+لا تنسوا واجب أمن المعلومات. The submission deadline is 15/10/2026 on the platform.,0,normal,AR_EN,APG_008,no,no,no,APG,0,existing_apg_label
+لا تنسوا واجب Information Security، آخر موعد للتسليم 15/10/2026 على المنصة.,0,normal,AR_WITH_EN_TERM,APG_008,no,no,no,APG,0,existing_apg_label
+وصلنا طلب لتغيير الرقم السري. The message asks for the verification code 905351 at http://pay-confirm.cc/form,1,otp,AR_EN,APG_009,yes,no,no,APG,1,existing_apg_label
+وصلنا طلب لتغيير الرقم السري، وتطلب الرسالة إدخال رمز OTP 905351 عبر http://pay-confirm.cc/form,1,otp,AR_WITH_EN_TERM,APG_009,yes,no,no,APG,1,existing_apg_label
+ألف مبروك، فزت بهاتف جديد وقسيمة شراء. The message requests address confirmation before the deadline at http://auth-center.site/claim,1,prize,AR_EN,APG_010,yes,no,no,APG,1,existing_apg_label
+ألف مبروك، فزت بهاتف جديد وVoucher للشراء، وتطلب الرسالة تأكيد العنوان قبل انتهاء المهلة عبر http://auth-center.site/claim,1,prize,AR_WITH_EN_TERM,APG_010,yes,no,no,APG,1,existing_apg_label
+كانت نتيجة المقابلة جيدة. They need an updated copy of your CV.,0,normal,AR_EN,APG_011,no,no,no,APG,0,existing_apg_label
+كانت نتيجة المقابلة جيدة، لكنهم يحتاجون إلى نسخة محدثة من الـ CV.,0,normal,AR_WITH_EN_TERM,APG_011,no,no,no,APG,0,existing_apg_label
+الوظيفة متاحة اليوم فقط والأماكن محدودة جداً. The message requests registration with the digital cities company at http://support-fix.net/form,1,job,AR_EN,APG_012,yes,no,no,APG,1,existing_apg_label
+الوظيفة متاحة اليوم فقط والأماكن محدودة جداً، وتطلب الرسالة إجراء Registration لدى شركة المدن الرقمية عبر http://support-fix.net/form,1,job,AR_WITH_EN_TERM,APG_012,yes,no,no,APG,1,existing_apg_label
+يقول والدي أن تمر على مكتبة المدينة. Pick up the medicine before closing time.,0,normal,AR_EN,APG_013,no,no,no,APG,0,existing_apg_label
+يطلب منك والدي المرور على مكتبة المدينة وأخذ الـ Medicine قبل الإغلاق.,0,normal,AR_WITH_EN_TERM,APG_013,no,no,no,APG,0,existing_apg_label
+إشعار دفع: لديك فاتورة غير مؤكدة. The message requests reviewing the transaction before cancellation at http://secure-login.online/verify,1,payment,AR_EN,APG_014,yes,no,no,APG,1,existing_apg_label
+إشعار دفع: لديك Invoice غير مؤكدة، وتطلب الرسالة مراجعة العملية فوراً قبل إلغائها عبر http://secure-login.online/verify,1,payment,AR_WITH_EN_TERM,APG_014,yes,no,no,APG,1,existing_apg_label
+رسالة رسمية: طلبك لدى الهوية الرقمية مرفوض مؤقتاً. The message requests identity verification again at http://auth-center.info/secure,1,account_suspension,AR_EN,APG_015,yes,no,no,APG,1,existing_apg_label
+رسالة رسمية: طلبك لدى الـ Digital ID مرفوض مؤقتاً، وتطلب الرسالة إعادة التحقق من الهوية عبر http://auth-center.info/secure,1,account_suspension,AR_WITH_EN_TERM,APG_015,yes,no,no,APG,1,existing_apg_label
+مفاجأة! اسمك ضمن الفائزين بجائزة رمضان. The message mentions claiming the prize within 24 hours at http://pay-confirm.site/confirm,1,prize,AR_EN,APG_016,yes,no,no,APG,1,existing_apg_label
+مفاجأة! اسمك ضمن الفائزين بجائزة رمضان، وتذكر الرسالة استلام الـ Prize خلال 24 ساعة عبر http://pay-confirm.site/confirm,1,prize,AR_WITH_EN_TERM,APG_016,yes,no,no,APG,1,existing_apg_label
+يا جماعة، غيّر الدكتور قاعة أمن المعلومات إلى الصالة الرياضية. The change starts next week.,0,normal,AR_EN,APG_017,no,no,no,APG,0,existing_apg_label
+يا جماعة، غيّر الدكتور قاعة Information Security إلى الصالة الرياضية ابتداءً من الأسبوع القادم.,0,normal,AR_WITH_EN_TERM,APG_017,no,no,no,APG,0,existing_apg_label
+العميل العزيز، شحنتك رقم 53812 تحتاج إلى تحقق جمركي سريع. The message requests filling in a form at http://verify-now.net/check,1,delivery,AR_EN,APG_018,yes,no,no,APG,1,existing_apg_label
+العميل العزيز، شحنتك رقم 53812 تحتاج إلى Customs Verification سريع، وتطلب الرسالة تعبئة النموذج عبر http://verify-now.net/check,1,delivery,AR_WITH_EN_TERM,APG_018,yes,no,no,APG,1,existing_apg_label
+خالد، نسيت مفاتيحك عندي أمس. Come by when you are finished.,0,normal,AR_EN,APG_019,no,no,no,APG,0,existing_apg_label
+خالد، نسيت الـ Keys عندي أمس، مرّ عليّ عند انتهائك.,0,normal,AR_WITH_EN_TERM,APG_019,no,no,no,APG,0,existing_apg_label
+العميل العزيز، شحنتك رقم 21127 تحتاج إلى تحقق جمركي سريع. The message requests filling in a form at http://delivery-check.com/review,1,delivery,AR_EN,APG_020,yes,no,no,APG,1,existing_apg_label
+العميل العزيز، شحنتك رقم 21127 تحتاج إلى Customs Verification سريع، وتطلب الرسالة تعبئة النموذج عبر http://delivery-check.com/review,1,delivery,AR_WITH_EN_TERM,APG_020,yes,no,no,APG,1,existing_apg_label
+تم حجز القاعة باسم الفريق يوم 10/06/2026 من 10:15 ص للمناقشة.,0,normal,ORIGINAL,APG_001,no,no,no,APG,0,existing_apg_label
+مرحبا، عندي ملاحظتين على التقرير، نتناقش فيهم بعد 4:45 م.,0,normal,ORIGINAL,APG_002,no,no,no,APG,0,existing_apg_label
+فرصة توظيف عاجلة للطلاب والخريجين، المقابلة بعد التسجيل ودفع رسوم ملف بسيطة عبر http://otp-gate.info/secure,1,job,ORIGINAL,APG_003,yes,no,no,APG,1,existing_apg_label
+وصلت شحنتك من المتجر الرسمي إلى الفرع، الاستلام متاح اليوم حتى 3:45 م.,0,normal,ORIGINAL,APG_004,no,no,no,APG,0,existing_apg_label
+الدفع فشل بسبب خطأ أمني، أعد إدخال المعلومات خلال 10 دقائق على http://auth-center.net/review,1,payment,ORIGINAL,APG_005,yes,no,no,APG,1,existing_apg_label
+فيه خصم حقيقي على الكتب من صيدلية الحي حتى نهاية الشهر.,0,normal,ORIGINAL,APG_006,no,no,no,APG,0,existing_apg_label
+تنبيه تقني: حسابك على السحابة مخترق، نزّل تطبيق الإصلاح خلال 6 ساعات من http://account-safe.site/review,1,technical_support,ORIGINAL,APG_007,yes,no,no,APG,1,existing_apg_label
+لا تنسوا واجب أمن المعلومات، آخر موعد للتسليم 15/10/2026 على المنصة.,0,normal,ORIGINAL,APG_008,no,no,no,APG,0,existing_apg_label
+وصلنا طلب لتغيير الرقم السري، لحماية الحساب اكتب رمز 905351 هنا http://pay-confirm.cc/form,1,otp,ORIGINAL,APG_009,yes,no,no,APG,1,existing_apg_label
+ألف مبروك، فزت بهاتف جديد وكوبون شراء، أكّد العنوان قبل انتهاء المهلة عبر http://auth-center.site/claim,1,prize,ORIGINAL,APG_010,yes,no,no,APG,1,existing_apg_label
+نتيجة المقابلة كانت جيدة، بس بدهم نسخة محدثة من السيرة.,0,normal,ORIGINAL,APG_011,no,no,no,APG,0,existing_apg_label
+الوظيفة متاحة اليوم فقط، أماكن محدودة جداً، سجّل الآن لدى شركة المدن الرقمية عبر http://support-fix.net/form,1,job,ORIGINAL,APG_012,yes,no,no,APG,1,existing_apg_label
+بابا بيقول مرّ على مكتبة المدينة وخذ الدواء قبل ما تسكر.,0,normal,ORIGINAL,APG_013,no,no,no,APG,0,existing_apg_label
+إشعار دفع: لديك فاتورة غير مؤكدة، راجع العملية فوراً قبل إلغائها من http://secure-login.online/verify,1,payment,ORIGINAL,APG_014,yes,no,no,APG,1,existing_apg_label
+رسالة رسمية: طلبك لدى الهوية الرقمية مرفوض مؤقتاً، أعد التحقق من الهوية على http://auth-center.info/secure,1,account_suspension,ORIGINAL,APG_015,yes,no,no,APG,1,existing_apg_label
+مفاجأة! اسمك ضمن الفائزين بجائزة رمضان، لا تفوّت الاستلام خلال 24 ساعة من http://pay-confirm.site/confirm,1,prize,ORIGINAL,APG_016,yes,no,no,APG,1,existing_apg_label
+يا جماعة، الدكتور غيّر قاعة أمن المعلومات إلى الصالة الرياضية ابتداءً من الأسبوع القادم.,0,normal,ORIGINAL,APG_017,no,no,no,APG,0,existing_apg_label
+العميل العزيز، شحنتك رقم 53812 تحتاج تحقق جمركي سريع، الرجاء تعبئة النموذج في http://verify-now.net/check,1,delivery,ORIGINAL,APG_018,yes,no,no,APG,1,existing_apg_label
+خالد، نسيت مفاتيحك عندي أمس، مرّ عليّ لما تخلص.,0,normal,ORIGINAL,APG_019,no,no,no,APG,0,existing_apg_label
+العميل العزيز، شحنتك رقم 21127 تحتاج تحقق جمركي سريع، الرجاء تعبئة النموذج في http://delivery-check.com/review,1,delivery,ORIGINAL,APG_020,yes,no,no,APG,1,existing_apg_label
+The hall has been booked under the team’s name on 10/06/2026 from 10:15 AM for the discussion.,0,normal,EN_ONLY,APG_001,no,no,no,APG,0,existing_apg_label
+"Hi, I have two comments on the report. Let’s discuss them after 4:45 PM.",0,normal,EN_ONLY,APG_002,no,no,no,APG,0,existing_apg_label
+Urgent job opportunity for students and graduates. The interview takes place after registration and payment of a small application fee via http://otp-gate.info/secure,1,job,EN_ONLY,APG_003,yes,no,no,APG,1,existing_apg_label
+Your shipment from the official store has arrived at the branch. Pickup is available today until 3:45 PM.,0,normal,EN_ONLY,APG_004,no,no,no,APG,0,existing_apg_label
+Payment failed due to a security error. Re-enter the information within 10 minutes at http://auth-center.net/review,1,payment,EN_ONLY,APG_005,yes,no,no,APG,1,existing_apg_label
+There is a genuine discount on books at the neighborhood pharmacy until the end of the month.,0,normal,EN_ONLY,APG_006,no,no,no,APG,0,existing_apg_label
+Technical alert: Your cloud account has been hacked. Download the repair application within 6 hours from http://account-safe.site/review,1,technical_support,EN_ONLY,APG_007,yes,no,no,APG,1,existing_apg_label
+Don’t forget the information security assignment. The submission deadline is 15/10/2026 on the platform.,0,normal,EN_ONLY,APG_008,no,no,no,APG,0,existing_apg_label
+"We received a request to change your password. To protect your account, enter code 905351 here http://pay-confirm.cc/form",1,otp,EN_ONLY,APG_009,yes,no,no,APG,1,existing_apg_label
+"Congratulations, you have won a new phone and a shopping voucher. Confirm your address before the deadline via http://auth-center.site/claim",1,prize,EN_ONLY,APG_010,yes,no,no,APG,1,existing_apg_label
+"The interview went well, but they want an updated copy of the CV.",0,normal,EN_ONLY,APG_011,no,no,no,APG,0,existing_apg_label
+"The job is available today only, with very limited spots. Register now with Digital Cities Company via http://support-fix.net/form",1,job,EN_ONLY,APG_012,yes,no,no,APG,1,existing_apg_label
+Dad says to stop by the city bookstore and pick up the medicine before it closes.,0,normal,EN_ONLY,APG_013,no,no,no,APG,0,existing_apg_label
+Payment notification: You have an unconfirmed invoice. Review the transaction immediately before it is canceled at http://secure-login.online/verify,1,payment,EN_ONLY,APG_014,yes,no,no,APG,1,existing_apg_label
+Official message: Your digital identity request has been temporarily rejected. Verify your identity again at http://auth-center.info/secure,1,account_suspension,EN_ONLY,APG_015,yes,no,no,APG,1,existing_apg_label
+Surprise! Your name is among the winners of the Ramadan prize. Don’t miss the chance to claim it within 24 hours at http://pay-confirm.site/confirm,1,prize,EN_ONLY,APG_016,yes,no,no,APG,1,existing_apg_label
+"Everyone, the lecturer has moved the information security class to the sports hall starting next week.",0,normal,EN_ONLY,APG_017,no,no,no,APG,0,existing_apg_label
+"Dear customer, your shipment number 53812 requires urgent customs verification. Please fill out the form at http://verify-now.net/check",1,delivery,EN_ONLY,APG_018,yes,no,no,APG,1,existing_apg_label
+"Khalid, you left your keys at my place yesterday. Stop by when you’re done.",0,normal,EN_ONLY,APG_019,no,no,no,APG,0,existing_apg_label
+"Dear customer, your shipment number 21127 requires urgent customs verification. Please fill out the form at http://delivery-check.com/review",1,delivery,EN_ONLY,APG_020,yes,no,no,APG,1,existing_apg_label
+حجزنا القاعة باسم الفريق يوم 10/06/2026 من 10:15 ص عشان المناقشة.,0,normal,SAUDI_DIALECT,APG_001,no,no,no,APG,0,existing_apg_label
+هلا، عندي ملاحظتين على التقرير، خلنا نتناقش فيها بعد 4:45 م.,0,normal,SAUDI_DIALECT,APG_002,no,no,no,APG,0,existing_apg_label
+فيه فرصة توظيف مستعجلة للطلاب والخريجين، المقابلة بعد التسجيل ودفع رسوم ملف بسيطة عن طريق http://otp-gate.info/secure,1,job,SAUDI_DIALECT,APG_003,yes,no,no,APG,1,existing_apg_label
+شحنتك وصلت من المتجر الرسمي للفرع، وتقدر تستلمها اليوم لين 3:45 م.,0,normal,SAUDI_DIALECT,APG_004,no,no,no,APG,0,existing_apg_label
+الدفع ما تم بسبب خطأ أمني، أعد إدخال المعلومات خلال 10 دقايق على http://auth-center.net/review,1,payment,SAUDI_DIALECT,APG_005,yes,no,no,APG,1,existing_apg_label
+فيه خصم فعلي على الكتب من صيدلية الحي لين آخر الشهر.,0,normal,SAUDI_DIALECT,APG_006,no,no,no,APG,0,existing_apg_label
+تنبيه تقني: حسابك على السحابة مخترق، نزّل تطبيق الإصلاح خلال 6 ساعات من الرابط http://account-safe.site/review,1,technical_support,SAUDI_DIALECT,APG_007,yes,no,no,APG,1,existing_apg_label
+لا تنسون واجب أمن المعلومات، آخر موعد تسليم 15/10/2026 على المنصة.,0,normal,SAUDI_DIALECT,APG_008,no,no,no,APG,0,existing_apg_label
+وصلنا طلب تغيير الرقم السري، عشان حماية الحساب اكتب رمز 905351 هنا http://pay-confirm.cc/form,1,otp,SAUDI_DIALECT,APG_009,yes,no,no,APG,1,existing_apg_label
+ألف مبروك، فزت بجوال جديد وكوبون شراء، أكّد العنوان قبل ما تنتهي المهلة عن طريق http://auth-center.site/claim,1,prize,SAUDI_DIALECT,APG_010,yes,no,no,APG,1,existing_apg_label
+نتيجة المقابلة كانت زينة، بس يبون نسخة محدّثة من السيرة.,0,normal,SAUDI_DIALECT,APG_011,no,no,no,APG,0,existing_apg_label
+الوظيفة متاحة اليوم بس، الأماكن محدودة مرة، سجّل الحين لدى شركة المدن الرقمية عن طريق http://support-fix.net/form,1,job,SAUDI_DIALECT,APG_012,yes,no,no,APG,1,existing_apg_label
+أبوي يقول مر على مكتبة المدينة وخذ الدوا قبل ما تقفل.,0,normal,SAUDI_DIALECT,APG_013,no,no,no,APG,0,existing_apg_label
+إشعار دفع: عندك فاتورة مو مؤكدة، راجع العملية الحين قبل ما تنلغي من http://secure-login.online/verify,1,payment,SAUDI_DIALECT,APG_014,yes,no,no,APG,1,existing_apg_label
+رسالة رسمية: طلبك لدى الهوية الرقمية مرفوض مؤقتًا، تأكد من هويتك مرة ثانية على http://auth-center.info/secure,1,account_suspension,SAUDI_DIALECT,APG_015,yes,no,no,APG,1,existing_apg_label
+مفاجأة! اسمك من ضمن الفايزين بجائزة رمضان، لا يفوتك الاستلام خلال 24 ساعة من http://pay-confirm.site/confirm,1,prize,SAUDI_DIALECT,APG_016,yes,no,no,APG,1,existing_apg_label
+يا جماعة، الدكتور غيّر قاعة أمن المعلومات للصالة الرياضية من الأسبوع الجاي.,0,normal,SAUDI_DIALECT,APG_017,no,no,no,APG,0,existing_apg_label
+عزيزي العميل، شحنتك رقم 53812 تحتاج تحقق جمركي سريع، عبّ النموذج في http://verify-now.net/check,1,delivery,SAUDI_DIALECT,APG_018,yes,no,no,APG,1,existing_apg_label
+يا خالد، نسيت مفاتيحك عندي أمس، مر علي إذا خلصت.,0,normal,SAUDI_DIALECT,APG_019,no,no,no,APG,0,existing_apg_label
+عزيزي العميل، شحنتك رقم 21127 تحتاج تحقق جمركي سريع، عبّ النموذج في http://delivery-check.com/review,1,delivery,SAUDI_DIALECT,APG_020,yes,no,no,APG,1,existing_apg_label
+حجزنا القاعة باسم الفريق يوم 10/06/2026 الساعة 10:15 الصبح. The discussion will take place in the booked room.,0,normal,SAUDI_AR_EN,APG_001,no,no,no,APG,0,existing_apg_label
+حجزنا القاعة باسم الفريق يوم 10/06/2026 الساعة 10:15 الصبح عشان الـ Discussion.,0,normal,SAUDI_AR_WITH_EN_TERM,APG_001,no,no,no,APG,0,existing_apg_label
+هلا، عندي ملاحظتين على التقرير. Let us discuss them after 4:45 PM.,0,normal,SAUDI_AR_EN,APG_002,no,no,no,APG,0,existing_apg_label
+هلا، عندي ملاحظتين على الـ Report، خلنا نتناقش فيها بعد 4:45 م.,0,normal,SAUDI_AR_WITH_EN_TERM,APG_002,no,no,no,APG,0,existing_apg_label
+فيه فرصة توظيف مستعجلة للطلاب والخريجين. The message requests registration and a small application fee at http://otp-gate.info/secure,1,job,SAUDI_AR_EN,APG_003,yes,no,no,APG,1,existing_apg_label
+فيه فرصة توظيف مستعجلة للطلاب والخريجين، والمقابلة بعد التسجيل ودفع رسوم الـ Application عن طريق http://otp-gate.info/secure,1,job,SAUDI_AR_WITH_EN_TERM,APG_003,yes,no,no,APG,1,existing_apg_label
+شحنتك وصلت من المتجر الرسمي للفرع. Pickup is available today until 3:45 PM.,0,normal,SAUDI_AR_EN,APG_004,no,no,no,APG,0,existing_apg_label
+شحنتك وصلت من المتجر الرسمي للفرع، والـ Pickup متاح اليوم لين 3:45 م.,0,normal,SAUDI_AR_WITH_EN_TERM,APG_004,no,no,no,APG,0,existing_apg_label
+الدفع ما تم بسبب خطأ أمني. The message requests re-entry of information within 10 minutes at http://auth-center.net/review,1,payment,SAUDI_AR_EN,APG_005,yes,no,no,APG,1,existing_apg_label
+الدفع ما تم بسبب خطأ أمني، والرسالة تطلب إعادة إدخال معلومات الـ Payment خلال 10 دقايق عن طريق http://auth-center.net/review,1,payment,SAUDI_AR_WITH_EN_TERM,APG_005,yes,no,no,APG,1,existing_apg_label
+فيه خصم فعلي على الكتب من صيدلية الحي. The discount lasts until the end of the month.,0,normal,SAUDI_AR_EN,APG_006,no,no,no,APG,0,existing_apg_label
+فيه Discount فعلي على الكتب من صيدلية الحي لين آخر الشهر.,0,normal,SAUDI_AR_WITH_EN_TERM,APG_006,no,no,no,APG,0,existing_apg_label
+تنبيه تقني: حسابك اللي على السحابة مخترق. The message requests downloading a repair application within 6 hours from http://account-safe.site/review,1,technical_support,SAUDI_AR_EN,APG_007,yes,no,no,APG,1,existing_apg_label
+تنبيه تقني: حسابك على الـ Cloud مخترق، والرسالة تطلب تنزيل تطبيق إصلاح خلال 6 ساعات من http://account-safe.site/review,1,technical_support,SAUDI_AR_WITH_EN_TERM,APG_007,yes,no,no,APG,1,existing_apg_label
+لا تنسون واجب أمن المعلومات. The submission deadline is 15/10/2026 on the platform.,0,normal,SAUDI_AR_EN,APG_008,no,no,no,APG,0,existing_apg_label
+لا تنسون واجب Information Security، آخر موعد تسليم 15/10/2026 على المنصة.,0,normal,SAUDI_AR_WITH_EN_TERM,APG_008,no,no,no,APG,0,existing_apg_label
+وصلنا طلب تغيير الرقم السري. The message asks for the verification code 905351 at http://pay-confirm.cc/form,1,otp,SAUDI_AR_EN,APG_009,yes,no,no,APG,1,existing_apg_label
+وصلنا طلب تغيير الرقم السري، والرسالة تطلب إدخال رمز OTP 905351 عن طريق http://pay-confirm.cc/form,1,otp,SAUDI_AR_WITH_EN_TERM,APG_009,yes,no,no,APG,1,existing_apg_label
+ألف مبروك، فزت بجوال جديد وكوبون شراء. The message requests address confirmation before the deadline at http://auth-center.site/claim,1,prize,SAUDI_AR_EN,APG_010,yes,no,no,APG,1,existing_apg_label
+ألف مبروك، فزت بجوال جديد وVoucher للشراء، والرسالة تطلب تأكيد العنوان قبل ما تنتهي المهلة عن طريق http://auth-center.site/claim,1,prize,SAUDI_AR_WITH_EN_TERM,APG_010,yes,no,no,APG,1,existing_apg_label
+نتيجة المقابلة كانت زينة. They need an updated copy of your CV.,0,normal,SAUDI_AR_EN,APG_011,no,no,no,APG,0,existing_apg_label
+نتيجة المقابلة كانت زينة، بس يبون نسخة محدّثة من الـ CV.,0,normal,SAUDI_AR_WITH_EN_TERM,APG_011,no,no,no,APG,0,existing_apg_label
+الوظيفة متاحة اليوم بس، والأماكن محدودة مرة. The message requests registration with the digital cities company at http://support-fix.net/form,1,job,SAUDI_AR_EN,APG_012,yes,no,no,APG,1,existing_apg_label
+الوظيفة متاحة اليوم بس والأماكن محدودة مرة، والرسالة تطلب Registration لدى شركة المدن الرقمية عن طريق http://support-fix.net/form,1,job,SAUDI_AR_WITH_EN_TERM,APG_012,yes,no,no,APG,1,existing_apg_label
+أبوي يقول مر على مكتبة المدينة. Pick up the medicine before closing time.,0,normal,SAUDI_AR_EN,APG_013,no,no,no,APG,0,existing_apg_label
+أبوي يقول مر على مكتبة المدينة وخذ الـ Medicine قبل ما تقفل.,0,normal,SAUDI_AR_WITH_EN_TERM,APG_013,no,no,no,APG,0,existing_apg_label
+إشعار دفع: عندك فاتورة مو مؤكدة. The message requests reviewing the transaction before cancellation at http://secure-login.online/verify,1,payment,SAUDI_AR_EN,APG_014,yes,no,no,APG,1,existing_apg_label
+إشعار دفع: عندك Invoice مو مؤكدة، والرسالة تطلب مراجعة العملية الحين قبل ما تنلغي عن طريق http://secure-login.online/verify,1,payment,SAUDI_AR_WITH_EN_TERM,APG_014,yes,no,no,APG,1,existing_apg_label
+رسالة رسمية: طلبك لدى الهوية الرقمية مرفوض مؤقتًا. The message requests identity verification again at http://auth-center.info/secure,1,account_suspension,SAUDI_AR_EN,APG_015,yes,no,no,APG,1,existing_apg_label
+رسالة رسمية: طلبك لدى الـ Digital ID مرفوض مؤقتًا، والرسالة تطلب إعادة التحقق من الهوية عن طريق http://auth-center.info/secure,1,account_suspension,SAUDI_AR_WITH_EN_TERM,APG_015,yes,no,no,APG,1,existing_apg_label
+مفاجأة! اسمك من ضمن الفايزين بجائزة رمضان. The message mentions claiming the prize within 24 hours at http://pay-confirm.site/confirm,1,prize,SAUDI_AR_EN,APG_016,yes,no,no,APG,1,existing_apg_label
+مفاجأة! اسمك من ضمن الفايزين بجائزة رمضان، والرسالة تذكر استلام الـ Prize خلال 24 ساعة عن طريق http://pay-confirm.site/confirm,1,prize,SAUDI_AR_WITH_EN_TERM,APG_016,yes,no,no,APG,1,existing_apg_label
+يا جماعة، الدكتور غيّر قاعة أمن المعلومات للصالة الرياضية. The change starts next week.,0,normal,SAUDI_AR_EN,APG_017,no,no,no,APG,0,existing_apg_label
+يا جماعة، الدكتور غيّر قاعة Information Security للصالة الرياضية من الأسبوع الجاي.,0,normal,SAUDI_AR_WITH_EN_TERM,APG_017,no,no,no,APG,0,existing_apg_label
+عزيزي العميل، شحنتك رقم 53812 تحتاج تحقق جمركي سريع. The message requests filling in a form at http://verify-now.net/check,1,delivery,SAUDI_AR_EN,APG_018,yes,no,no,APG,1,existing_apg_label
+عزيزي العميل، شحنتك رقم 53812 تحتاج Customs Verification سريع، والرسالة تطلب تعبئة النموذج في http://verify-now.net/check,1,delivery,SAUDI_AR_WITH_EN_TERM,APG_018,yes,no,no,APG,1,existing_apg_label
+يا خالد، نسيت مفاتيحك عندي أمس. Come by when you are finished.,0,normal,SAUDI_AR_EN,APG_019,no,no,no,APG,0,existing_apg_label
+يا خالد، نسيت الـ Keys عندي أمس، مر علي إذا خلصت.,0,normal,SAUDI_AR_WITH_EN_TERM,APG_019,no,no,no,APG,0,existing_apg_label
+عزيزي العميل، شحنتك رقم 21127 تحتاج تحقق جمركي سريع. The message requests filling in a form at http://delivery-check.com/review,1,delivery,SAUDI_AR_EN,APG_020,yes,no,no,APG,1,existing_apg_label
+عزيزي العميل، شحنتك رقم 21127 تحتاج Customs Verification سريع، والرسالة تطلب تعبئة النموذج في http://delivery-check.com/review,1,delivery,SAUDI_AR_WITH_EN_TERM,APG_020,yes,no,no,APG,1,existing_apg_label
+شكرا لتسوقك، اضغط الرابط للاطلاع على الفاتورة https://go.ikea.com.sa/yhrDNJ,0,normal,ORIGINAL,ARSPAM_163,yes,no,no,Arabic_Spam_test.csv,0,source_nonspam
+"تم إصدار وصفة 
+للمستفيد 509*
+للتفاصيل
+sms.wasfaty.sa/
+للصيدليات
+wasfaty.sa/c
+للتواصل
+920000932",0,normal,ORIGINAL,ARSPAM_164,yes,no,yes,Arabic_Spam_test.csv,0,source_nonspam
+"تم تحديث حالة الوصفة 
+للتفاصيل :
+sms.wasfaty.sa/
+لتقييم الخدمة:
+http://tiny.cc/wasfatysa",0,normal,ORIGINAL,ARSPAM_165,yes,no,no,Arabic_Spam_test.csv,0,source_nonspam
+عزيزنا العميل ، لقد حجزنا موعد لطبلكم  من الساعة 10-17 ، يوم :  11.10.2022 . طلبات التركيب مثل الباركيه ، ورق الجدران ، الأبواب .... إلخ ، لها جدول آخر خاص بمواعيدها ربما يختلف قليلاً عن الموعد المذكور في هذه الرسالة .,0,normal,ORIGINAL,ARSPAM_166,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+"تذكير!  , موعدك مع الدكتور HOME VISITING DOCTOR في 28/10/2020 12:00 مالرجاء الحضور 30 دقيقة قبل الموعد و يجب احضار الاثبات الاصلي للمريض عند كل زيارة. للالغاء يرجي الاتصال 920033440 ",0,normal,ORIGINAL,ARSPAM_167,no,no,yes,Arabic_Spam_test.csv,0,source_nonspam
+شكراً على زيارتك مستشفى المانع (الدمام) ، ساعدنا على تطوير خدماتنا بتقييم رضاك عنا http://patient.almanahospital.com/welcome/01/Ia,0,normal,ORIGINAL,ARSPAM_168,yes,no,no,Arabic_Spam_test.csv,0,source_nonspam
+",  تم حجز موعدك بنجاح في (فرع الدمام) مع الدكتور فراس المصطفى في 04/12/2022 11:30 ص الرجاء الحضور 30 دقيقة قبل الموعد",0,normal,ORIGINAL,ARSPAM_169,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+تم التسجيل بنجاح، اسم المستخدم هو رقم الهوية وكلمة المرور هي 463834,0,normal,ORIGINAL,ARSPAM_170,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+2043 هي كلمة المرور المؤقتة، الرجاء استخدامها لإكمال تسجيل الدخول,0,normal,ORIGINAL,ARSPAM_171,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+تم استلام طلبك بنجاح في برنامج حساب المواطن، نشكر لك تعاونك,0,normal,ORIGINAL,ARSPAM_172,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+"الرقم السري المؤقت للدخول الى النفاذ هو: 5130
+النفاذ الوطني الموحد",0,normal,ORIGINAL,ARSPAM_173,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+الرقم السري المؤقت : 4383,0,normal,ORIGINAL,ARSPAM_174,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+عزيزنا المستأجر:يمكنك الموافقة على توثيق عقد الإيجار رقم # عبر شبكة إيجار خلال مهلة 7 أيام عبر الرابط الآتي: https://eservices.ejar.sa/r/ ,0,normal,ORIGINAL,ARSPAM_175,yes,no,no,Arabic_Spam_test.csv,0,source_nonspam
+لقد فاتك 1 مكالمة . المكالمة الاخيرة كانت بتاريخ  2020/02/09 عند 08:59:54. ,0,normal,ORIGINAL,ARSPAM_176,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+مرحبا! سيتم تسليم شحنة نمشي SSA10A277410 من طلبيتك رقم  اليوم. راجع التفاصيل هنا https://s-sc.noon.com/1nWkDVo072E,0,normal,ORIGINAL,ARSPAM_177,yes,no,no,Arabic_Spam_test.csv,0,source_nonspam
+مرحبا! فريق التوصيل لدينا (+966-557680851) في الطريق لتسليم شحنتك  من نمشي من الطلبية .,0,normal,ORIGINAL,ARSPAM_178,no,no,yes,Arabic_Spam_test.csv,0,source_nonspam
+عزيزي عميل ايكيا نود أن نحيطكم علما بأنه ستتم زيارتكم من قبل فريق فلو غدا الأحد  43625شكرا لكDear IKEA customer  We would like to inform you that the FLOW Team will visit you tomorrow 9-Jun-2019Thank you ,0,normal,ORIGINAL,ARSPAM_179,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+"كلمة مرور لمرة واحدة
+رمز:9165
+لـ :عرض بيانات البطاقة - تطبيق المباشر",0,normal,ORIGINAL,ARSPAM_180,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+"حوالة واردة:داخلية
+مبلغ:SAR 6000.00
+الى:*6443
+من: السنتلي
+من حساب:*6662
+في:22-11-01 13:14",0,normal,ORIGINAL,ARSPAM_181,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+"شراء عبر نقاط البيع
+بطاقة:*1375;مدى(Apple Pay)
+من:*6443
+لدى:IKEA DHAHRAN
+مبلغ:SAR 7.00
+في:22-11-01 14:02",0,normal,ORIGINAL,ARSPAM_182,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+"استرداد شراء الانترنت
+بطاقة:1375;مدى
+مبلغ:SAR 32.00
+لدى:HungerStation
+في:23-03-04 00:06",0,normal,ORIGINAL,ARSPAM_183,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+"كلمة مرور لمرة واحدة
+رمز:9829
+لـ :الدخول - تطبيق المباشر",0,normal,ORIGINAL,ARSPAM_184,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+"كلمة مرور لمرة واحدة
+رمز:7682
+لـ :اصدار بطاقة صراف - جهاز الخدمة الذاتية",0,normal,ORIGINAL,ARSPAM_185,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+"حوالة محلية
+عبر:NATIONAL COMMERCIAL BANK, THE
+مبلغ:SAR 990.00
+الى:6443
+من:جامعة الأمام عبدالرحمن بن فيصل مكاف
+في:23-03-27 00:39",0,normal,ORIGINAL,ARSPAM_186,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+"ننصح بعدم مشاركة الرمز لحمايتك من الاحتيال
+الرمز:616513
+بطاقة:*1375
+مبلغ:SAR 52.52
+لدى:Noon E Commerce Sol.
+في:23-03-29 02:10",0,normal,ORIGINAL,ARSPAM_187,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+"عزيزي العميل، شحنتكم رقم  جاهزة للاستلام من فرع حي النور - الدمام ، الموقع : https://splonline.com.sa/ref/ برمز التسليم : 185 الرجاء سداد الرسوم المطلوبة على الشحنة عبر الرابط التالي: https://splonline.com.sa/ar/paybill/?billno=
+ ويمكنكم طلب توصيلها الى المنزل بـ 30 ريال او الى محطة الطرود بـ 5 ريال عن طريق سبل اون لاين - خدمة تغير وجهة شحنة بعد دفع الرسوم",0,normal,ORIGINAL,ARSPAM_188,yes,no,no,Arabic_Spam_test.csv,0,source_nonspam
+Thank you for shopping. Your invoice is available through the link. https://go.ikea.com.sa/yhrDNJ,0,normal,EN_ONLY,ARSPAM_163,yes,no,no,Arabic_Spam_test.csv,0,source_nonspam
+شكرًا لتسوقك. Your invoice is available through the link. https://go.ikea.com.sa/yhrDNJ,0,normal,AR_EN,ARSPAM_163,yes,no,no,Arabic_Spam_test.csv,0,source_nonspam
+شكرًا لتسوقك. يمكنك الاطلاع على Invoice عبر الرابط. https://go.ikea.com.sa/yhrDNJ,0,normal,AR_WITH_EN_TERM,ARSPAM_163,yes,no,no,Arabic_Spam_test.csv,0,source_nonspam
+يعطيك العافية على تسوقك. تقدر تشوف الفاتورة من الرابط. https://go.ikea.com.sa/yhrDNJ,0,normal,SAUDI_DIALECT,ARSPAM_163,yes,no,no,Arabic_Spam_test.csv,0,source_nonspam
+يعطيك العافية على تسوقك. Your invoice is available through the link. https://go.ikea.com.sa/yhrDNJ,0,normal,SAUDI_AR_EN,ARSPAM_163,yes,no,no,Arabic_Spam_test.csv,0,source_nonspam
+يعطيك العافية على تسوقك. تقدر تشوف Invoice من الرابط. https://go.ikea.com.sa/yhrDNJ,0,normal,SAUDI_AR_WITH_EN_TERM,ARSPAM_163,yes,no,no,Arabic_Spam_test.csv,0,source_nonspam
+"A prescription was issued for beneficiary 509*. Details, pharmacy links and contact number are available. sms.wasfaty.sa/ wasfaty.sa/c 920000932",0,normal,EN_ONLY,ARSPAM_164,yes,no,yes,Arabic_Spam_test.csv,0,source_nonspam
+"تم إصدار وصفة للمستفيد 509*. Details, pharmacy links and contact number are available. sms.wasfaty.sa/ wasfaty.sa/c 920000932",0,normal,AR_EN,ARSPAM_164,yes,no,yes,Arabic_Spam_test.csv,0,source_nonspam
+تم إصدار وصفة للمستفيد 509*. تتوفر Details وروابط الصيدليات ورقم التواصل. sms.wasfaty.sa/ wasfaty.sa/c 920000932,0,normal,AR_WITH_EN_TERM,ARSPAM_164,yes,no,yes,Arabic_Spam_test.csv,0,source_nonspam
+صدرت وصفة للمستفيد 509*. التفاصيل وروابط الصيدليات ورقم التواصل موجودة. sms.wasfaty.sa/ wasfaty.sa/c 920000932,0,normal,SAUDI_DIALECT,ARSPAM_164,yes,no,yes,Arabic_Spam_test.csv,0,source_nonspam
+"صدرت وصفة للمستفيد 509*. Details, pharmacy links and contact number are available. sms.wasfaty.sa/ wasfaty.sa/c 920000932",0,normal,SAUDI_AR_EN,ARSPAM_164,yes,no,yes,Arabic_Spam_test.csv,0,source_nonspam
+صدرت وصفة للمستفيد 509*. Details وروابط الصيدليات ورقم التواصل موجودة. sms.wasfaty.sa/ wasfaty.sa/c 920000932,0,normal,SAUDI_AR_WITH_EN_TERM,ARSPAM_164,yes,no,yes,Arabic_Spam_test.csv,0,source_nonspam
+The prescription status has been updated. Details and service rating links are available. sms.wasfaty.sa/ http://tiny.cc/wasfatysa,0,normal,EN_ONLY,ARSPAM_165,yes,no,no,Arabic_Spam_test.csv,0,source_nonspam
+تم تحديث حالة الوصفة. Details and service rating links are available. sms.wasfaty.sa/ http://tiny.cc/wasfatysa,0,normal,AR_EN,ARSPAM_165,yes,no,no,Arabic_Spam_test.csv,0,source_nonspam
+تم تحديث حالة الوصفة. تتوفر روابط Details وتقييم الخدمة. sms.wasfaty.sa/ http://tiny.cc/wasfatysa,0,normal,AR_WITH_EN_TERM,ARSPAM_165,yes,no,no,Arabic_Spam_test.csv,0,source_nonspam
+تحدثت حالة الوصفة. روابط التفاصيل وتقييم الخدمة موجودة. sms.wasfaty.sa/ http://tiny.cc/wasfatysa,0,normal,SAUDI_DIALECT,ARSPAM_165,yes,no,no,Arabic_Spam_test.csv,0,source_nonspam
+تحدثت حالة الوصفة. Details and service rating links are available. sms.wasfaty.sa/ http://tiny.cc/wasfatysa,0,normal,SAUDI_AR_EN,ARSPAM_165,yes,no,no,Arabic_Spam_test.csv,0,source_nonspam
+تحدثت حالة الوصفة. روابط Details وتقييم الخدمة موجودة. sms.wasfaty.sa/ http://tiny.cc/wasfatysa,0,normal,SAUDI_AR_WITH_EN_TERM,ARSPAM_165,yes,no,no,Arabic_Spam_test.csv,0,source_nonspam
+"Your order appointment is booked for 11.10.2022 from 10 to 17. Installation orders such as flooring, wallpaper and doors have a separate schedule that may differ. 10-17",0,normal,EN_ONLY,ARSPAM_166,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+"تم حجز موعد طلبكم يوم 11.10.2022 من 10 إلى 17. Installation orders such as flooring, wallpaper and doors have a separate schedule that may differ. 10-17",0,normal,AR_EN,ARSPAM_166,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+تم حجز موعد طلبكم يوم 11.10.2022 من 10 إلى 17. طلبات Installation كالأرضيات وورق الجدران والأبواب لها جدول آخر قد يختلف. 10-17,0,normal,AR_WITH_EN_TERM,ARSPAM_166,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+حجزنا موعد طلبكم يوم 11.10.2022 من 10 لين 17. طلبات التركيب مثل الأرضيات وورق الجدران والأبواب لها جدول ثاني ممكن يختلف. 10-17,0,normal,SAUDI_DIALECT,ARSPAM_166,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+"حجزنا موعد طلبكم يوم 11.10.2022 من 10 لين 17. Installation orders such as flooring, wallpaper and doors have a separate schedule that may differ. 10-17",0,normal,SAUDI_AR_EN,ARSPAM_166,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+حجزنا موعد طلبكم يوم 11.10.2022 من 10 لين 17. طلبات Installation مثل الأرضيات وورق الجدران والأبواب لها جدول ثاني ممكن يختلف. 10-17,0,normal,SAUDI_AR_WITH_EN_TERM,ARSPAM_166,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+Reminder of your HOME VISITING DOCTOR appointment on 28/10/2020 at 12:00. Arrive 30 minutes early with original patient ID for every visit; cancellation number is listed. 920033440,0,normal,EN_ONLY,ARSPAM_167,no,no,yes,Arabic_Spam_test.csv,0,source_nonspam
+تذكير بموعد الطبيب HOME VISITING DOCTOR في 28/10/2020 الساعة 12:00. Arrive 30 minutes early with original patient ID for every visit; cancellation number is listed. 920033440,0,normal,AR_EN,ARSPAM_167,no,no,yes,Arabic_Spam_test.csv,0,source_nonspam
+تذكير بموعد الطبيب HOME VISITING DOCTOR في 28/10/2020 الساعة 12:00. الحضور قبل الموعد بـ30 دقيقة وإحضار إثبات المريض الأصلي عند كل زيارة، ورقم Cancellation مذكور. 920033440,0,normal,AR_WITH_EN_TERM,ARSPAM_167,no,no,yes,Arabic_Spam_test.csv,0,source_nonspam
+تذكير بموعد الدكتور HOME VISITING DOCTOR يوم 28/10/2020 الساعة 12:00. تعال قبل الموعد بـ30 دقيقة وجب إثبات المريض الأصلي بكل زيارة، ورقم الإلغاء موجود. 920033440,0,normal,SAUDI_DIALECT,ARSPAM_167,no,no,yes,Arabic_Spam_test.csv,0,source_nonspam
+تذكير بموعد الدكتور HOME VISITING DOCTOR يوم 28/10/2020 الساعة 12:00. Arrive 30 minutes early with original patient ID for every visit; cancellation number is listed. 920033440,0,normal,SAUDI_AR_EN,ARSPAM_167,no,no,yes,Arabic_Spam_test.csv,0,source_nonspam
+تذكير بموعد الدكتور HOME VISITING DOCTOR يوم 28/10/2020 الساعة 12:00. تعال قبل الموعد بـ30 دقيقة وجب إثبات المريض الأصلي بكل زيارة، ورقم Cancellation موجود. 920033440,0,normal,SAUDI_AR_WITH_EN_TERM,ARSPAM_167,no,no,yes,Arabic_Spam_test.csv,0,source_nonspam
+Thank you for visiting Almana Hospital in Dammam. Help improve our services by rating your experience. http://patient.almanahospital.com/welcome/01/Ia,0,normal,EN_ONLY,ARSPAM_168,yes,no,no,Arabic_Spam_test.csv,0,source_nonspam
+شكرًا لزيارة مستشفى المانع بالدمام. Help improve our services by rating your experience. http://patient.almanahospital.com/welcome/01/Ia,0,normal,AR_EN,ARSPAM_168,yes,no,no,Arabic_Spam_test.csv,0,source_nonspam
+شكرًا لزيارة مستشفى المانع بالدمام. ساعدنا على تطوير خدماتنا عبر Rating. http://patient.almanahospital.com/welcome/01/Ia,0,normal,AR_WITH_EN_TERM,ARSPAM_168,yes,no,no,Arabic_Spam_test.csv,0,source_nonspam
+يعطيك العافية على زيارة مستشفى المانع بالدمام. ساعدنا نطور خدماتنا عن طريق التقييم. http://patient.almanahospital.com/welcome/01/Ia,0,normal,SAUDI_DIALECT,ARSPAM_168,yes,no,no,Arabic_Spam_test.csv,0,source_nonspam
+يعطيك العافية على زيارة مستشفى المانع بالدمام. Help improve our services by rating your experience. http://patient.almanahospital.com/welcome/01/Ia,0,normal,SAUDI_AR_EN,ARSPAM_168,yes,no,no,Arabic_Spam_test.csv,0,source_nonspam
+يعطيك العافية على زيارة مستشفى المانع بالدمام. ساعدنا نطور خدماتنا عن طريق Rating. http://patient.almanahospital.com/welcome/01/Ia,0,normal,SAUDI_AR_WITH_EN_TERM,ARSPAM_168,yes,no,no,Arabic_Spam_test.csv,0,source_nonspam
+Your Dammam appointment with Dr. Firas Al Mustafa is booked for 04/12/2022 at 11:30 AM. Please arrive 30 minutes before the appointment.,0,normal,EN_ONLY,ARSPAM_169,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+تم حجز موعدك بفرع الدمام مع الدكتور فراس المصطفى في 04/12/2022 الساعة 11:30 صباحًا. Please arrive 30 minutes before the appointment.,0,normal,AR_EN,ARSPAM_169,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+تم حجز موعدك بفرع الدمام مع الدكتور فراس المصطفى في 04/12/2022 الساعة 11:30 صباحًا. يرجى الحضور قبل Appointment بـ30 دقيقة.,0,normal,AR_WITH_EN_TERM,ARSPAM_169,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+حجزنا موعدك بفرع الدمام مع الدكتور فراس المصطفى يوم 04/12/2022 الساعة 11:30 الصبح. تعال قبل الموعد بـ30 دقيقة.,0,normal,SAUDI_DIALECT,ARSPAM_169,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+حجزنا موعدك بفرع الدمام مع الدكتور فراس المصطفى يوم 04/12/2022 الساعة 11:30 الصبح. Please arrive 30 minutes before the appointment.,0,normal,SAUDI_AR_EN,ARSPAM_169,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+حجزنا موعدك بفرع الدمام مع الدكتور فراس المصطفى يوم 04/12/2022 الساعة 11:30 الصبح. تعال قبل Appointment بـ30 دقيقة.,0,normal,SAUDI_AR_WITH_EN_TERM,ARSPAM_169,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+Registration completed successfully. Username is the ID number and the password is listed. 463834,0,normal,EN_ONLY,ARSPAM_170,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+تم التسجيل بنجاح. Username is the ID number and the password is listed. 463834,0,normal,AR_EN,ARSPAM_170,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+تم التسجيل بنجاح. اسم المستخدم رقم الهوية وPassword مذكورة. 463834,0,normal,AR_WITH_EN_TERM,ARSPAM_170,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+تم تسجيلك بنجاح. اسم المستخدم رقم الهوية وكلمة المرور موجودة. 463834,0,normal,SAUDI_DIALECT,ARSPAM_170,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+تم تسجيلك بنجاح. Username is the ID number and the password is listed. 463834,0,normal,SAUDI_AR_EN,ARSPAM_170,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+تم تسجيلك بنجاح. اسم المستخدم رقم الهوية وPassword موجودة. 463834,0,normal,SAUDI_AR_WITH_EN_TERM,ARSPAM_170,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+A temporary password has been issued. Use the code to complete sign-in. 2043,0,normal,EN_ONLY,ARSPAM_171,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+صدرت كلمة المرور المؤقتة. Use the code to complete sign-in. 2043,0,normal,AR_EN,ARSPAM_171,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+صدرت كلمة المرور المؤقتة. استخدم OTP لإكمال تسجيل الدخول. 2043,0,normal,AR_WITH_EN_TERM,ARSPAM_171,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+ترى صدرت كلمة المرور المؤقتة. استخدم الرمز عشان تكمل تسجيل الدخول. 2043,0,normal,SAUDI_DIALECT,ARSPAM_171,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+ترى صدرت كلمة المرور المؤقتة. Use the code to complete sign-in. 2043,0,normal,SAUDI_AR_EN,ARSPAM_171,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+ترى صدرت كلمة المرور المؤقتة. استخدم OTP عشان تكمل تسجيل الدخول. 2043,0,normal,SAUDI_AR_WITH_EN_TERM,ARSPAM_171,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+Your Citizen Account application has been received. Thank you; receipt is confirmed.,0,normal,EN_ONLY,ARSPAM_172,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+تم استلام طلبك في برنامج حساب المواطن. Thank you; receipt is confirmed.,0,normal,AR_EN,ARSPAM_172,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+تم استلام طلبك في برنامج حساب المواطن. شكرًا لك، تم تأكيد Receipt.,0,normal,AR_WITH_EN_TERM,ARSPAM_172,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+وصلنا طلبك ببرنامج حساب المواطن. يعطيك العافية، تم تأكيد الاستلام.,0,normal,SAUDI_DIALECT,ARSPAM_172,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+وصلنا طلبك ببرنامج حساب المواطن. Thank you; receipt is confirmed.,0,normal,SAUDI_AR_EN,ARSPAM_172,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+وصلنا طلبك ببرنامج حساب المواطن. يعطيك العافية، تم تأكيد Receipt.,0,normal,SAUDI_AR_WITH_EN_TERM,ARSPAM_172,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+A sign-in code has been issued for National Single Sign-On. The temporary password is listed. 5130,0,normal,EN_ONLY,ARSPAM_173,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+تم إصدار رمز الدخول للنفاذ الوطني الموحد. The temporary password is listed. 5130,0,normal,AR_EN,ARSPAM_173,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+تم إصدار رمز الدخول للنفاذ الوطني الموحد. OTP مذكورة. 5130,0,normal,AR_WITH_EN_TERM,ARSPAM_173,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+صدر رمز الدخول للنفاذ الوطني الموحد. كلمة المرور المؤقتة موجودة. 5130,0,normal,SAUDI_DIALECT,ARSPAM_173,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+صدر رمز الدخول للنفاذ الوطني الموحد. The temporary password is listed. 5130,0,normal,SAUDI_AR_EN,ARSPAM_173,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+صدر رمز الدخول للنفاذ الوطني الموحد. OTP موجودة. 5130,0,normal,SAUDI_AR_WITH_EN_TERM,ARSPAM_173,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+A temporary password has been issued. The code is listed. 4383,0,normal,EN_ONLY,ARSPAM_174,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+صدرت كلمة المرور المؤقتة. The code is listed. 4383,0,normal,AR_EN,ARSPAM_174,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+صدرت كلمة المرور المؤقتة. OTP مذكور. 4383,0,normal,AR_WITH_EN_TERM,ARSPAM_174,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+ترى صدرت كلمة المرور المؤقتة. الرمز موجود. 4383,0,normal,SAUDI_DIALECT,ARSPAM_174,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+ترى صدرت كلمة المرور المؤقتة. The code is listed. 4383,0,normal,SAUDI_AR_EN,ARSPAM_174,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+ترى صدرت كلمة المرور المؤقتة. OTP موجود. 4383,0,normal,SAUDI_AR_WITH_EN_TERM,ARSPAM_174,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+"Dear tenant, you may approve lease contract # through Ejar. The approval period is 7 days and the link is included. https://eservices.ejar.sa/r/",0,normal,EN_ONLY,ARSPAM_175,yes,no,no,Arabic_Spam_test.csv,0,source_nonspam
+عزيزي المستأجر، يمكنك الموافقة على توثيق عقد الإيجار رقم # عبر شبكة إيجار. The approval period is 7 days and the link is included. https://eservices.ejar.sa/r/,0,normal,AR_EN,ARSPAM_175,yes,no,no,Arabic_Spam_test.csv,0,source_nonspam
+عزيزي المستأجر، يمكنك الموافقة على توثيق عقد الإيجار رقم # عبر شبكة إيجار. مدة Approval 7 أيام والرابط مرفق. https://eservices.ejar.sa/r/,0,normal,AR_WITH_EN_TERM,ARSPAM_175,yes,no,no,Arabic_Spam_test.csv,0,source_nonspam
+عزيزي المستأجر، تقدر توافق على توثيق عقد الإيجار رقم # بشبكة إيجار. مدة الموافقة 7 أيام والرابط موجود. https://eservices.ejar.sa/r/,0,normal,SAUDI_DIALECT,ARSPAM_175,yes,no,no,Arabic_Spam_test.csv,0,source_nonspam
+عزيزي المستأجر، تقدر توافق على توثيق عقد الإيجار رقم # بشبكة إيجار. The approval period is 7 days and the link is included. https://eservices.ejar.sa/r/,0,normal,SAUDI_AR_EN,ARSPAM_175,yes,no,no,Arabic_Spam_test.csv,0,source_nonspam
+عزيزي المستأجر، تقدر توافق على توثيق عقد الإيجار رقم # بشبكة إيجار. مدة Approval 7 أيام والرابط موجود. https://eservices.ejar.sa/r/,0,normal,SAUDI_AR_WITH_EN_TERM,ARSPAM_175,yes,no,no,Arabic_Spam_test.csv,0,source_nonspam
+You have one missed call. The last call was on 2020/02/09 at 08:59:54. 1,0,normal,EN_ONLY,ARSPAM_176,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+لديك مكالمة واحدة فائتة. The last call was on 2020/02/09 at 08:59:54. 1,0,normal,AR_EN,ARSPAM_176,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+لديك مكالمة واحدة فائتة. تاريخ آخر Call 2020/02/09 الساعة 08:59:54. 1,0,normal,AR_WITH_EN_TERM,ARSPAM_176,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+فاتتك مكالمة وحدة. آخر مكالمة كانت بتاريخ 2020/02/09 الساعة 08:59:54. 1,0,normal,SAUDI_DIALECT,ARSPAM_176,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+فاتتك مكالمة وحدة. The last call was on 2020/02/09 at 08:59:54. 1,0,normal,SAUDI_AR_EN,ARSPAM_176,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+فاتتك مكالمة وحدة. آخر Call كانت بتاريخ 2020/02/09 الساعة 08:59:54. 1,0,normal,SAUDI_AR_WITH_EN_TERM,ARSPAM_176,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+Your Namshi shipment SSA10A277410 will be delivered today. Details are available through the link. https://s-sc.noon.com/1nWkDVo072E,0,normal,EN_ONLY,ARSPAM_177,yes,no,no,Arabic_Spam_test.csv,0,source_nonspam
+سيتم تسليم شحنة نمشي SSA10A277410 اليوم. Details are available through the link. https://s-sc.noon.com/1nWkDVo072E,0,normal,AR_EN,ARSPAM_177,yes,no,no,Arabic_Spam_test.csv,0,source_nonspam
+سيتم تسليم شحنة نمشي SSA10A277410 اليوم. تتوفر Details عبر الرابط. https://s-sc.noon.com/1nWkDVo072E,0,normal,AR_WITH_EN_TERM,ARSPAM_177,yes,no,no,Arabic_Spam_test.csv,0,source_nonspam
+شحنتك من نمشي SSA10A277410 بتوصلك اليوم. التفاصيل موجودة بالرابط. https://s-sc.noon.com/1nWkDVo072E,0,normal,SAUDI_DIALECT,ARSPAM_177,yes,no,no,Arabic_Spam_test.csv,0,source_nonspam
+شحنتك من نمشي SSA10A277410 بتوصلك اليوم. Details are available through the link. https://s-sc.noon.com/1nWkDVo072E,0,normal,SAUDI_AR_EN,ARSPAM_177,yes,no,no,Arabic_Spam_test.csv,0,source_nonspam
+شحنتك من نمشي SSA10A277410 بتوصلك اليوم. Details موجودة بالرابط. https://s-sc.noon.com/1nWkDVo072E,0,normal,SAUDI_AR_WITH_EN_TERM,ARSPAM_177,yes,no,no,Arabic_Spam_test.csv,0,source_nonspam
+The delivery team is on its way with your Namshi shipment. Contact number is listed. +966-557680851,0,normal,EN_ONLY,ARSPAM_178,no,no,yes,Arabic_Spam_test.csv,0,source_nonspam
+فريق التوصيل في طريقه إليك لتسليم شحنة نمشي. Contact number is listed. +966-557680851,0,normal,AR_EN,ARSPAM_178,no,no,yes,Arabic_Spam_test.csv,0,source_nonspam
+فريق التوصيل في طريقه إليك لتسليم شحنة نمشي. رقم Contact مذكور. +966-557680851,0,normal,AR_WITH_EN_TERM,ARSPAM_178,no,no,yes,Arabic_Spam_test.csv,0,source_nonspam
+فريق التوصيل بطريقه لك عشان يسلمك شحنة نمشي. رقم التواصل موجود. +966-557680851,0,normal,SAUDI_DIALECT,ARSPAM_178,no,no,yes,Arabic_Spam_test.csv,0,source_nonspam
+فريق التوصيل بطريقه لك عشان يسلمك شحنة نمشي. Contact number is listed. +966-557680851,0,normal,SAUDI_AR_EN,ARSPAM_178,no,no,yes,Arabic_Spam_test.csv,0,source_nonspam
+فريق التوصيل بطريقه لك عشان يسلمك شحنة نمشي. رقم Contact موجود. +966-557680851,0,normal,SAUDI_AR_WITH_EN_TERM,ARSPAM_178,no,no,yes,Arabic_Spam_test.csv,0,source_nonspam
+"Dear IKEA customer, the FLOW team will visit tomorrow, Sunday 9 June 2019. Thank you; the visit is scheduled. 43625",0,normal,EN_ONLY,ARSPAM_179,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+عزيزي عميل إيكيا، سيزورك فريق فلو غدًا الأحد 9 يونيو 2019. Thank you; the visit is scheduled. 43625,0,normal,AR_EN,ARSPAM_179,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+عزيزي عميل إيكيا، سيزورك فريق فلو غدًا الأحد 9 يونيو 2019. شكرًا لك، Visit مقررة. 43625,0,normal,AR_WITH_EN_TERM,ARSPAM_179,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+عزيزي عميل إيكيا، فريق فلو بيزورك بكرة الأحد 9 يونيو 2019. يعطيك العافية، الزيارة مقررة. 43625,0,normal,SAUDI_DIALECT,ARSPAM_179,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+عزيزي عميل إيكيا، فريق فلو بيزورك بكرة الأحد 9 يونيو 2019. Thank you; the visit is scheduled. 43625,0,normal,SAUDI_AR_EN,ARSPAM_179,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+عزيزي عميل إيكيا، فريق فلو بيزورك بكرة الأحد 9 يونيو 2019. يعطيك العافية، Visit مقررة. 43625,0,normal,SAUDI_AR_WITH_EN_TERM,ARSPAM_179,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+A one-time password was issued to view card details in the Al Mubasher app. The code is listed. 9165,0,normal,EN_ONLY,ARSPAM_180,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+صدرت كلمة مرور لمرة واحدة لعرض بيانات البطاقة في تطبيق المباشر. The code is listed. 9165,0,normal,AR_EN,ARSPAM_180,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+صدرت كلمة مرور لمرة واحدة لعرض بيانات البطاقة في تطبيق المباشر. OTP مذكور. 9165,0,normal,AR_WITH_EN_TERM,ARSPAM_180,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+صدرت كلمة مرور لمرة وحدة عشان عرض بيانات البطاقة بتطبيق المباشر. الرمز موجود. 9165,0,normal,SAUDI_DIALECT,ARSPAM_180,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+صدرت كلمة مرور لمرة وحدة عشان عرض بيانات البطاقة بتطبيق المباشر. The code is listed. 9165,0,normal,SAUDI_AR_EN,ARSPAM_180,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+صدرت كلمة مرور لمرة وحدة عشان عرض بيانات البطاقة بتطبيق المباشر. OTP موجود. 9165,0,normal,SAUDI_AR_WITH_EN_TERM,ARSPAM_180,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+Incoming internal transfer of SAR 6000.00. To *6443 from Al Santali account *6662 on 22-11-01 at 13:14.,0,normal,EN_ONLY,ARSPAM_181,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+حوالة داخلية واردة بقيمة SAR 6000.00. To *6443 from Al Santali account *6662 on 22-11-01 at 13:14.,0,normal,AR_EN,ARSPAM_181,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+حوالة داخلية واردة بقيمة SAR 6000.00. Account المستلم *6443 من السنتلي حساب *6662 بتاريخ 22-11-01 الساعة 13:14.,0,normal,AR_WITH_EN_TERM,ARSPAM_181,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+وصلتك حوالة داخلية بـSAR 6000.00. الحساب المستلم *6443 من السنتلي حساب *6662 بتاريخ 22-11-01 الساعة 13:14.,0,normal,SAUDI_DIALECT,ARSPAM_181,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+وصلتك حوالة داخلية بـSAR 6000.00. To *6443 from Al Santali account *6662 on 22-11-01 at 13:14.,0,normal,SAUDI_AR_EN,ARSPAM_181,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+وصلتك حوالة داخلية بـSAR 6000.00. Account المستلم *6443 من السنتلي حساب *6662 بتاريخ 22-11-01 الساعة 13:14.,0,normal,SAUDI_AR_WITH_EN_TERM,ARSPAM_181,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+Point-of-sale purchase using Mada card *1375 via Apple Pay. SAR 7.00 from *6443 at IKEA DHAHRAN on 22-11-01 at 14:02.,0,normal,EN_ONLY,ARSPAM_182,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+شراء عبر نقاط البيع ببطاقة مدى *1375 عبر Apple Pay. SAR 7.00 from *6443 at IKEA DHAHRAN on 22-11-01 at 14:02.,0,normal,AR_EN,ARSPAM_182,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+شراء عبر نقاط البيع ببطاقة مدى *1375 عبر Apple Pay. Amount SAR 7.00 من *6443 لدى IKEA DHAHRAN في 22-11-01 الساعة 14:02.,0,normal,AR_WITH_EN_TERM,ARSPAM_182,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+تم شراء بنقاط البيع ببطاقة مدى *1375 عبر Apple Pay. المبلغ SAR 7.00 من *6443 لدى IKEA DHAHRAN بتاريخ 22-11-01 الساعة 14:02.,0,normal,SAUDI_DIALECT,ARSPAM_182,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+تم شراء بنقاط البيع ببطاقة مدى *1375 عبر Apple Pay. SAR 7.00 from *6443 at IKEA DHAHRAN on 22-11-01 at 14:02.,0,normal,SAUDI_AR_EN,ARSPAM_182,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+تم شراء بنقاط البيع ببطاقة مدى *1375 عبر Apple Pay. Amount SAR 7.00 من *6443 لدى IKEA DHAHRAN بتاريخ 22-11-01 الساعة 14:02.,0,normal,SAUDI_AR_WITH_EN_TERM,ARSPAM_182,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+Online purchase refunded to Mada card 1375. SAR 32.00 at HungerStation on 23-03-04 at 00:06.,0,normal,EN_ONLY,ARSPAM_183,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+تم استرداد شراء إلكتروني ببطاقة مدى 1375. SAR 32.00 at HungerStation on 23-03-04 at 00:06.,0,normal,AR_EN,ARSPAM_183,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+تم استرداد شراء إلكتروني ببطاقة مدى 1375. Amount SAR 32.00 لدى HungerStation في 23-03-04 الساعة 00:06.,0,normal,AR_WITH_EN_TERM,ARSPAM_183,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+رجع لك مبلغ شراء أونلاين ببطاقة مدى 1375. المبلغ SAR 32.00 لدى HungerStation بتاريخ 23-03-04 الساعة 00:06.,0,normal,SAUDI_DIALECT,ARSPAM_183,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+رجع لك مبلغ شراء أونلاين ببطاقة مدى 1375. SAR 32.00 at HungerStation on 23-03-04 at 00:06.,0,normal,SAUDI_AR_EN,ARSPAM_183,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+رجع لك مبلغ شراء أونلاين ببطاقة مدى 1375. Amount SAR 32.00 لدى HungerStation بتاريخ 23-03-04 الساعة 00:06.,0,normal,SAUDI_AR_WITH_EN_TERM,ARSPAM_183,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+A one-time password was issued to sign in to Al Mubasher. The code is listed. 9829,0,normal,EN_ONLY,ARSPAM_184,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+صدرت كلمة مرور لمرة واحدة للدخول إلى تطبيق المباشر. The code is listed. 9829,0,normal,AR_EN,ARSPAM_184,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+صدرت كلمة مرور لمرة واحدة للدخول إلى تطبيق المباشر. OTP مذكور. 9829,0,normal,AR_WITH_EN_TERM,ARSPAM_184,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+صدرت كلمة مرور لمرة وحدة عشان تدخل تطبيق المباشر. الرمز موجود. 9829,0,normal,SAUDI_DIALECT,ARSPAM_184,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+صدرت كلمة مرور لمرة وحدة عشان تدخل تطبيق المباشر. The code is listed. 9829,0,normal,SAUDI_AR_EN,ARSPAM_184,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+صدرت كلمة مرور لمرة وحدة عشان تدخل تطبيق المباشر. OTP موجود. 9829,0,normal,SAUDI_AR_WITH_EN_TERM,ARSPAM_184,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+A one-time password was issued for ATM card issuance at a self-service machine. The code is listed. 7682,0,normal,EN_ONLY,ARSPAM_185,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+صدرت كلمة مرور لمرة واحدة لإصدار بطاقة صراف عبر جهاز الخدمة الذاتية. The code is listed. 7682,0,normal,AR_EN,ARSPAM_185,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+صدرت كلمة مرور لمرة واحدة لإصدار بطاقة صراف عبر جهاز الخدمة الذاتية. OTP مذكور. 7682,0,normal,AR_WITH_EN_TERM,ARSPAM_185,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+صدرت كلمة مرور لمرة وحدة عشان تطلع بطاقة صراف من جهاز الخدمة الذاتية. الرمز موجود. 7682,0,normal,SAUDI_DIALECT,ARSPAM_185,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+صدرت كلمة مرور لمرة وحدة عشان تطلع بطاقة صراف من جهاز الخدمة الذاتية. The code is listed. 7682,0,normal,SAUDI_AR_EN,ARSPAM_185,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+صدرت كلمة مرور لمرة وحدة عشان تطلع بطاقة صراف من جهاز الخدمة الذاتية. OTP موجود. 7682,0,normal,SAUDI_AR_WITH_EN_TERM,ARSPAM_185,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+"Local transfer via NATIONAL COMMERCIAL BANK, THE for SAR 990.00. To 6443 from Imam Abdulrahman Bin Faisal University on 23-03-27 at 00:39, allowance indicated.",0,normal,EN_ONLY,ARSPAM_186,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+"حوالة محلية عبر NATIONAL COMMERCIAL BANK, THE بقيمة SAR 990.00. To 6443 from Imam Abdulrahman Bin Faisal University on 23-03-27 at 00:39, allowance indicated.",0,normal,AR_EN,ARSPAM_186,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+"حوالة محلية عبر NATIONAL COMMERCIAL BANK, THE بقيمة SAR 990.00. إلى 6443 من جامعة الإمام عبدالرحمن بن فيصل بتاريخ 23-03-27 الساعة 00:39، Allowance مذكورة.",0,normal,AR_WITH_EN_TERM,ARSPAM_186,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+"وصلت حوالة محلية عبر NATIONAL COMMERCIAL BANK, THE بـSAR 990.00. إلى 6443 من جامعة الإمام عبدالرحمن بن فيصل بتاريخ 23-03-27 الساعة 00:39، المكافأة مذكورة.",0,normal,SAUDI_DIALECT,ARSPAM_186,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+"وصلت حوالة محلية عبر NATIONAL COMMERCIAL BANK, THE بـSAR 990.00. To 6443 from Imam Abdulrahman Bin Faisal University on 23-03-27 at 00:39, allowance indicated.",0,normal,SAUDI_AR_EN,ARSPAM_186,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+"وصلت حوالة محلية عبر NATIONAL COMMERCIAL BANK, THE بـSAR 990.00. إلى 6443 من جامعة الإمام عبدالرحمن بن فيصل بتاريخ 23-03-27 الساعة 00:39، Allowance مذكورة.",0,normal,SAUDI_AR_WITH_EN_TERM,ARSPAM_186,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+"Do not share your verification code to protect yourself against fraud. The code is listed for card *1375, SAR 52.52 at Noon E Commerce Sol. on 23-03-29 at 02:10. 616513",0,normal,EN_ONLY,ARSPAM_187,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+"ننصح بعدم مشاركة رمز التحقق لحمايتك من الاحتيال. The code is listed for card *1375, SAR 52.52 at Noon E Commerce Sol. on 23-03-29 at 02:10. 616513",0,normal,AR_EN,ARSPAM_187,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+ننصح بعدم مشاركة رمز التحقق لحمايتك من الاحتيال. OTP مذكور لبطاقة *1375 ومبلغ SAR 52.52 لدى Noon E Commerce Sol. بتاريخ 23-03-29 الساعة 02:10. 616513,0,normal,AR_WITH_EN_TERM,ARSPAM_187,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+لا تشارك رمز التحقق عشان تحمي نفسك من الاحتيال. الرمز موجود لبطاقة *1375 ومبلغ SAR 52.52 لدى Noon E Commerce Sol. بتاريخ 23-03-29 الساعة 02:10. 616513,0,normal,SAUDI_DIALECT,ARSPAM_187,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+"لا تشارك رمز التحقق عشان تحمي نفسك من الاحتيال. The code is listed for card *1375, SAR 52.52 at Noon E Commerce Sol. on 23-03-29 at 02:10. 616513",0,normal,SAUDI_AR_EN,ARSPAM_187,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+لا تشارك رمز التحقق عشان تحمي نفسك من الاحتيال. OTP موجود لبطاقة *1375 ومبلغ SAR 52.52 لدى Noon E Commerce Sol. بتاريخ 23-03-29 الساعة 02:10. 616513,0,normal,SAUDI_AR_WITH_EN_TERM,ARSPAM_187,no,no,no,Arabic_Spam_test.csv,0,source_nonspam
+Your shipment is ready for pickup at Al Noor branch in Dammam with delivery code 185. Location and fee payment links are included; home delivery costs SAR 30 or parcel station delivery SAR 5 after payment through SPL Online. https://splonline.com.sa/ref/ https://splonline.com.sa/ar/paybill/?billno=,0,normal,EN_ONLY,ARSPAM_188,yes,no,no,Arabic_Spam_test.csv,0,source_nonspam
+شحنتكم جاهزة للاستلام من فرع حي النور بالدمام برمز تسليم 185. Location and fee payment links are included; home delivery costs SAR 30 or parcel station delivery SAR 5 after payment through SPL Online. https://splonline.com.sa/ref/ https://splonline.com.sa/ar/paybill/?billno=,0,normal,AR_EN,ARSPAM_188,yes,no,no,Arabic_Spam_test.csv,0,source_nonspam
+شحنتكم جاهزة للاستلام من فرع حي النور بالدمام برمز تسليم 185. روابط الموقع وسداد الرسوم مرفقة، وتتوفر خدمة Delivery للمنزل بـ30 ريالًا أو لمحطة الطرود بـ5 ريالات بعد السداد عبر سبل أون لاين. https://splonline.com.sa/ref/ https://splonline.com.sa/ar/paybill/?billno=,0,normal,AR_WITH_EN_TERM,ARSPAM_188,yes,no,no,Arabic_Spam_test.csv,0,source_nonspam
+ترى شحنتكم جاهزة للاستلام من فرع حي النور بالدمام برمز تسليم 185. روابط الموقع وسداد الرسوم موجودة، وتقدر تطلب التوصيل للبيت بـ30 ريال أو محطة الطرود بـ5 ريال بعد السداد من سبل أون لاين. https://splonline.com.sa/ref/ https://splonline.com.sa/ar/paybill/?billno=,0,normal,SAUDI_DIALECT,ARSPAM_188,yes,no,no,Arabic_Spam_test.csv,0,source_nonspam
+ترى شحنتكم جاهزة للاستلام من فرع حي النور بالدمام برمز تسليم 185. Location and fee payment links are included; home delivery costs SAR 30 or parcel station delivery SAR 5 after payment through SPL Online. https://splonline.com.sa/ref/ https://splonline.com.sa/ar/paybill/?billno=,0,normal,SAUDI_AR_EN,ARSPAM_188,yes,no,no,Arabic_Spam_test.csv,0,source_nonspam
+ترى شحنتكم جاهزة للاستلام من فرع حي النور بالدمام برمز تسليم 185. روابط الموقع وسداد الرسوم موجودة، وتقدر تطلب Delivery للبيت بـ30 ريال أو محطة الطرود بـ5 ريال بعد السداد من سبل أون لاين. https://splonline.com.sa/ref/ https://splonline.com.sa/ar/paybill/?billno=,0,normal,SAUDI_AR_WITH_EN_TERM,ARSPAM_188,yes,no,no,Arabic_Spam_test.csv,0,source_nonspam

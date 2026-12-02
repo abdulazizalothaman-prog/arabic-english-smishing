@@ -1,0 +1,141 @@
+﻿text,label,attack_type,pattern,source_id,URL,EMAIL,PHONE
+تم حجز القاعة باسم الفريق يوم 10/06/2026 الساعة 10:15 صباحاً. The discussion will take place in the booked room.,0,normal,AR_EN,APG_001,no,no,no
+تم حجز القاعة باسم الفريق يوم 10/06/2026 الساعة 10:15 صباحاً لعقد الـ Discussion.,0,normal,AR_WITH_EN_TERM,APG_001,no,no,no
+مرحباً، لدي ملاحظتان على التقرير. Let us discuss them after 4:45 PM.,0,normal,AR_EN,APG_002,no,no,no
+مرحباً، لدي ملاحظتان على الـ Report، نناقشهما بعد الساعة 4:45 مساءً.,0,normal,AR_WITH_EN_TERM,APG_002,no,no,no
+فرصة توظيف عاجلة للطلاب والخريجين. The message requests registration and a small application fee at http://otp-gate.info/secure,1,job,AR_EN,APG_003,yes,no,no
+فرصة توظيف عاجلة للطلاب والخريجين، المقابلة بعد التسجيل ودفع رسوم الـ Application عبر http://otp-gate.info/secure,1,job,AR_WITH_EN_TERM,APG_003,yes,no,no
+وصلت شحنتك من المتجر الرسمي إلى الفرع. Pickup is available today until 3:45 PM.,0,normal,AR_EN,APG_004,no,no,no
+وصلت شحنتك من المتجر الرسمي إلى الفرع، وخدمة Pickup متاحة اليوم حتى الساعة 3:45 مساءً.,0,normal,AR_WITH_EN_TERM,APG_004,no,no,no
+فشل الدفع بسبب خطأ أمني. The message requests re-entry of information within 10 minutes at http://auth-center.net/review,1,payment,AR_EN,APG_005,yes,no,no
+فشل الدفع بسبب خطأ أمني، وتطلب الرسالة إعادة إدخال معلومات الـ Payment خلال 10 دقائق عبر http://auth-center.net/review,1,payment,AR_WITH_EN_TERM,APG_005,yes,no,no
+يوجد خصم حقيقي على الكتب من صيدلية الحي. The discount lasts until the end of the month.,0,normal,AR_EN,APG_006,no,no,no
+يوجد Discount حقيقي على الكتب من صيدلية الحي حتى نهاية الشهر.,0,normal,AR_WITH_EN_TERM,APG_006,no,no,no
+تنبيه تقني: حسابك على السحابة مخترق. The message requests downloading a repair application within 6 hours from http://account-safe.site/review,1,technical_support,AR_EN,APG_007,yes,no,no
+تنبيه تقني: حسابك على الـ Cloud مخترق، وتطلب الرسالة تنزيل تطبيق إصلاح خلال 6 ساعات من http://account-safe.site/review,1,technical_support,AR_WITH_EN_TERM,APG_007,yes,no,no
+لا تنسوا واجب أمن المعلومات. The submission deadline is 15/10/2026 on the platform.,0,normal,AR_EN,APG_008,no,no,no
+لا تنسوا واجب Information Security، آخر موعد للتسليم 15/10/2026 على المنصة.,0,normal,AR_WITH_EN_TERM,APG_008,no,no,no
+وصلنا طلب لتغيير الرقم السري. The message asks for the verification code 905351 at http://pay-confirm.cc/form,1,otp,AR_EN,APG_009,yes,no,no
+وصلنا طلب لتغيير الرقم السري، وتطلب الرسالة إدخال رمز OTP 905351 عبر http://pay-confirm.cc/form,1,otp,AR_WITH_EN_TERM,APG_009,yes,no,no
+ألف مبروك، فزت بهاتف جديد وقسيمة شراء. The message requests address confirmation before the deadline at http://auth-center.site/claim,1,prize,AR_EN,APG_010,yes,no,no
+ألف مبروك، فزت بهاتف جديد وVoucher للشراء، وتطلب الرسالة تأكيد العنوان قبل انتهاء المهلة عبر http://auth-center.site/claim,1,prize,AR_WITH_EN_TERM,APG_010,yes,no,no
+كانت نتيجة المقابلة جيدة. They need an updated copy of your CV.,0,normal,AR_EN,APG_011,no,no,no
+كانت نتيجة المقابلة جيدة، لكنهم يحتاجون إلى نسخة محدثة من الـ CV.,0,normal,AR_WITH_EN_TERM,APG_011,no,no,no
+الوظيفة متاحة اليوم فقط والأماكن محدودة جداً. The message requests registration with the digital cities company at http://support-fix.net/form,1,job,AR_EN,APG_012,yes,no,no
+الوظيفة متاحة اليوم فقط والأماكن محدودة جداً، وتطلب الرسالة إجراء Registration لدى شركة المدن الرقمية عبر http://support-fix.net/form,1,job,AR_WITH_EN_TERM,APG_012,yes,no,no
+يقول والدي أن تمر على مكتبة المدينة. Pick up the medicine before closing time.,0,normal,AR_EN,APG_013,no,no,no
+يطلب منك والدي المرور على مكتبة المدينة وأخذ الـ Medicine قبل الإغلاق.,0,normal,AR_WITH_EN_TERM,APG_013,no,no,no
+إشعار دفع: لديك فاتورة غير مؤكدة. The message requests reviewing the transaction before cancellation at http://secure-login.online/verify,1,payment,AR_EN,APG_014,yes,no,no
+إشعار دفع: لديك Invoice غير مؤكدة، وتطلب الرسالة مراجعة العملية فوراً قبل إلغائها عبر http://secure-login.online/verify,1,payment,AR_WITH_EN_TERM,APG_014,yes,no,no
+رسالة رسمية: طلبك لدى الهوية الرقمية مرفوض مؤقتاً. The message requests identity verification again at http://auth-center.info/secure,1,account_suspension,AR_EN,APG_015,yes,no,no
+رسالة رسمية: طلبك لدى الـ Digital ID مرفوض مؤقتاً، وتطلب الرسالة إعادة التحقق من الهوية عبر http://auth-center.info/secure,1,account_suspension,AR_WITH_EN_TERM,APG_015,yes,no,no
+مفاجأة! اسمك ضمن الفائزين بجائزة رمضان. The message mentions claiming the prize within 24 hours at http://pay-confirm.site/confirm,1,prize,AR_EN,APG_016,yes,no,no
+مفاجأة! اسمك ضمن الفائزين بجائزة رمضان، وتذكر الرسالة استلام الـ Prize خلال 24 ساعة عبر http://pay-confirm.site/confirm,1,prize,AR_WITH_EN_TERM,APG_016,yes,no,no
+يا جماعة، غيّر الدكتور قاعة أمن المعلومات إلى الصالة الرياضية. The change starts next week.,0,normal,AR_EN,APG_017,no,no,no
+يا جماعة، غيّر الدكتور قاعة Information Security إلى الصالة الرياضية ابتداءً من الأسبوع القادم.,0,normal,AR_WITH_EN_TERM,APG_017,no,no,no
+العميل العزيز، شحنتك رقم 53812 تحتاج إلى تحقق جمركي سريع. The message requests filling in a form at http://verify-now.net/check,1,delivery,AR_EN,APG_018,yes,no,no
+العميل العزيز، شحنتك رقم 53812 تحتاج إلى Customs Verification سريع، وتطلب الرسالة تعبئة النموذج عبر http://verify-now.net/check,1,delivery,AR_WITH_EN_TERM,APG_018,yes,no,no
+خالد، نسيت مفاتيحك عندي أمس. Come by when you are finished.,0,normal,AR_EN,APG_019,no,no,no
+خالد، نسيت الـ Keys عندي أمس، مرّ عليّ عند انتهائك.,0,normal,AR_WITH_EN_TERM,APG_019,no,no,no
+العميل العزيز، شحنتك رقم 21127 تحتاج إلى تحقق جمركي سريع. The message requests filling in a form at http://delivery-check.com/review,1,delivery,AR_EN,APG_020,yes,no,no
+العميل العزيز، شحنتك رقم 21127 تحتاج إلى Customs Verification سريع، وتطلب الرسالة تعبئة النموذج عبر http://delivery-check.com/review,1,delivery,AR_WITH_EN_TERM,APG_020,yes,no,no
+تم حجز القاعة باسم الفريق يوم 10/06/2026 من 10:15 ص للمناقشة.,0,normal,ORIGINAL,APG_001,no,no,no
+مرحبا، عندي ملاحظتين على التقرير، نتناقش فيهم بعد 4:45 م.,0,normal,ORIGINAL,APG_002,no,no,no
+فرصة توظيف عاجلة للطلاب والخريجين، المقابلة بعد التسجيل ودفع رسوم ملف بسيطة عبر http://otp-gate.info/secure,1,job,ORIGINAL,APG_003,yes,no,no
+وصلت شحنتك من المتجر الرسمي إلى الفرع، الاستلام متاح اليوم حتى 3:45 م.,0,normal,ORIGINAL,APG_004,no,no,no
+الدفع فشل بسبب خطأ أمني، أعد إدخال المعلومات خلال 10 دقائق على http://auth-center.net/review,1,payment,ORIGINAL,APG_005,yes,no,no
+فيه خصم حقيقي على الكتب من صيدلية الحي حتى نهاية الشهر.,0,normal,ORIGINAL,APG_006,no,no,no
+تنبيه تقني: حسابك على السحابة مخترق، نزّل تطبيق الإصلاح خلال 6 ساعات من http://account-safe.site/review,1,technical_support,ORIGINAL,APG_007,yes,no,no
+لا تنسوا واجب أمن المعلومات، آخر موعد للتسليم 15/10/2026 على المنصة.,0,normal,ORIGINAL,APG_008,no,no,no
+وصلنا طلب لتغيير الرقم السري، لحماية الحساب اكتب رمز 905351 هنا http://pay-confirm.cc/form,1,otp,ORIGINAL,APG_009,yes,no,no
+ألف مبروك، فزت بهاتف جديد وكوبون شراء، أكّد العنوان قبل انتهاء المهلة عبر http://auth-center.site/claim,1,prize,ORIGINAL,APG_010,yes,no,no
+نتيجة المقابلة كانت جيدة، بس بدهم نسخة محدثة من السيرة.,0,normal,ORIGINAL,APG_011,no,no,no
+الوظيفة متاحة اليوم فقط، أماكن محدودة جداً، سجّل الآن لدى شركة المدن الرقمية عبر http://support-fix.net/form,1,job,ORIGINAL,APG_012,yes,no,no
+بابا بيقول مرّ على مكتبة المدينة وخذ الدواء قبل ما تسكر.,0,normal,ORIGINAL,APG_013,no,no,no
+إشعار دفع: لديك فاتورة غير مؤكدة، راجع العملية فوراً قبل إلغائها من http://secure-login.online/verify,1,payment,ORIGINAL,APG_014,yes,no,no
+رسالة رسمية: طلبك لدى الهوية الرقمية مرفوض مؤقتاً، أعد التحقق من الهوية على http://auth-center.info/secure,1,account_suspension,ORIGINAL,APG_015,yes,no,no
+مفاجأة! اسمك ضمن الفائزين بجائزة رمضان، لا تفوّت الاستلام خلال 24 ساعة من http://pay-confirm.site/confirm,1,prize,ORIGINAL,APG_016,yes,no,no
+يا جماعة، الدكتور غيّر قاعة أمن المعلومات إلى الصالة الرياضية ابتداءً من الأسبوع القادم.,0,normal,ORIGINAL,APG_017,no,no,no
+العميل العزيز، شحنتك رقم 53812 تحتاج تحقق جمركي سريع، الرجاء تعبئة النموذج في http://verify-now.net/check,1,delivery,ORIGINAL,APG_018,yes,no,no
+خالد، نسيت مفاتيحك عندي أمس، مرّ عليّ لما تخلص.,0,normal,ORIGINAL,APG_019,no,no,no
+العميل العزيز، شحنتك رقم 21127 تحتاج تحقق جمركي سريع، الرجاء تعبئة النموذج في http://delivery-check.com/review,1,delivery,ORIGINAL,APG_020,yes,no,no
+The hall has been booked under the team’s name on 10/06/2026 from 10:15 AM for the discussion.,0,normal,EN_ONLY,APG_001,no,no,no
+"Hi, I have two comments on the report. Let’s discuss them after 4:45 PM.",0,normal,EN_ONLY,APG_002,no,no,no
+Urgent job opportunity for students and graduates. The interview takes place after registration and payment of a small application fee via http://otp-gate.info/secure,1,job,EN_ONLY,APG_003,yes,no,no
+Your shipment from the official store has arrived at the branch. Pickup is available today until 3:45 PM.,0,normal,EN_ONLY,APG_004,no,no,no
+Payment failed due to a security error. Re-enter the information within 10 minutes at http://auth-center.net/review,1,payment,EN_ONLY,APG_005,yes,no,no
+There is a genuine discount on books at the neighborhood pharmacy until the end of the month.,0,normal,EN_ONLY,APG_006,no,no,no
+Technical alert: Your cloud account has been hacked. Download the repair application within 6 hours from http://account-safe.site/review,1,technical_support,EN_ONLY,APG_007,yes,no,no
+Don’t forget the information security assignment. The submission deadline is 15/10/2026 on the platform.,0,normal,EN_ONLY,APG_008,no,no,no
+"We received a request to change your password. To protect your account, enter code 905351 here http://pay-confirm.cc/form",1,otp,EN_ONLY,APG_009,yes,no,no
+"Congratulations, you have won a new phone and a shopping voucher. Confirm your address before the deadline via http://auth-center.site/claim",1,prize,EN_ONLY,APG_010,yes,no,no
+"The interview went well, but they want an updated copy of the CV.",0,normal,EN_ONLY,APG_011,no,no,no
+"The job is available today only, with very limited spots. Register now with Digital Cities Company via http://support-fix.net/form",1,job,EN_ONLY,APG_012,yes,no,no
+Dad says to stop by the city bookstore and pick up the medicine before it closes.,0,normal,EN_ONLY,APG_013,no,no,no
+Payment notification: You have an unconfirmed invoice. Review the transaction immediately before it is canceled at http://secure-login.online/verify,1,payment,EN_ONLY,APG_014,yes,no,no
+Official message: Your digital identity request has been temporarily rejected. Verify your identity again at http://auth-center.info/secure,1,account_suspension,EN_ONLY,APG_015,yes,no,no
+Surprise! Your name is among the winners of the Ramadan prize. Don’t miss the chance to claim it within 24 hours at http://pay-confirm.site/confirm,1,prize,EN_ONLY,APG_016,yes,no,no
+"Everyone, the lecturer has moved the information security class to the sports hall starting next week.",0,normal,EN_ONLY,APG_017,no,no,no
+"Dear customer, your shipment number 53812 requires urgent customs verification. Please fill out the form at http://verify-now.net/check",1,delivery,EN_ONLY,APG_018,yes,no,no
+"Khalid, you left your keys at my place yesterday. Stop by when you’re done.",0,normal,EN_ONLY,APG_019,no,no,no
+"Dear customer, your shipment number 21127 requires urgent customs verification. Please fill out the form at http://delivery-check.com/review",1,delivery,EN_ONLY,APG_020,yes,no,no
+حجزنا القاعة باسم الفريق يوم 10/06/2026 من 10:15 ص عشان المناقشة.,0,normal,SAUDI_DIALECT,APG_001,no,no,no
+هلا، عندي ملاحظتين على التقرير، خلنا نتناقش فيها بعد 4:45 م.,0,normal,SAUDI_DIALECT,APG_002,no,no,no
+فيه فرصة توظيف مستعجلة للطلاب والخريجين، المقابلة بعد التسجيل ودفع رسوم ملف بسيطة عن طريق http://otp-gate.info/secure,1,job,SAUDI_DIALECT,APG_003,yes,no,no
+شحنتك وصلت من المتجر الرسمي للفرع، وتقدر تستلمها اليوم لين 3:45 م.,0,normal,SAUDI_DIALECT,APG_004,no,no,no
+الدفع ما تم بسبب خطأ أمني، أعد إدخال المعلومات خلال 10 دقايق على http://auth-center.net/review,1,payment,SAUDI_DIALECT,APG_005,yes,no,no
+فيه خصم فعلي على الكتب من صيدلية الحي لين آخر الشهر.,0,normal,SAUDI_DIALECT,APG_006,no,no,no
+تنبيه تقني: حسابك على السحابة مخترق، نزّل تطبيق الإصلاح خلال 6 ساعات من الرابط http://account-safe.site/review,1,technical_support,SAUDI_DIALECT,APG_007,yes,no,no
+لا تنسون واجب أمن المعلومات، آخر موعد تسليم 15/10/2026 على المنصة.,0,normal,SAUDI_DIALECT,APG_008,no,no,no
+وصلنا طلب تغيير الرقم السري، عشان حماية الحساب اكتب رمز 905351 هنا http://pay-confirm.cc/form,1,otp,SAUDI_DIALECT,APG_009,yes,no,no
+ألف مبروك، فزت بجوال جديد وكوبون شراء، أكّد العنوان قبل ما تنتهي المهلة عن طريق http://auth-center.site/claim,1,prize,SAUDI_DIALECT,APG_010,yes,no,no
+نتيجة المقابلة كانت زينة، بس يبون نسخة محدّثة من السيرة.,0,normal,SAUDI_DIALECT,APG_011,no,no,no
+الوظيفة متاحة اليوم بس، الأماكن محدودة مرة، سجّل الحين لدى شركة المدن الرقمية عن طريق http://support-fix.net/form,1,job,SAUDI_DIALECT,APG_012,yes,no,no
+أبوي يقول مر على مكتبة المدينة وخذ الدوا قبل ما تقفل.,0,normal,SAUDI_DIALECT,APG_013,no,no,no
+إشعار دفع: عندك فاتورة مو مؤكدة، راجع العملية الحين قبل ما تنلغي من http://secure-login.online/verify,1,payment,SAUDI_DIALECT,APG_014,yes,no,no
+رسالة رسمية: طلبك لدى الهوية الرقمية مرفوض مؤقتًا، تأكد من هويتك مرة ثانية على http://auth-center.info/secure,1,account_suspension,SAUDI_DIALECT,APG_015,yes,no,no
+مفاجأة! اسمك من ضمن الفايزين بجائزة رمضان، لا يفوتك الاستلام خلال 24 ساعة من http://pay-confirm.site/confirm,1,prize,SAUDI_DIALECT,APG_016,yes,no,no
+يا جماعة، الدكتور غيّر قاعة أمن المعلومات للصالة الرياضية من الأسبوع الجاي.,0,normal,SAUDI_DIALECT,APG_017,no,no,no
+عزيزي العميل، شحنتك رقم 53812 تحتاج تحقق جمركي سريع، عبّ النموذج في http://verify-now.net/check,1,delivery,SAUDI_DIALECT,APG_018,yes,no,no
+يا خالد، نسيت مفاتيحك عندي أمس، مر علي إذا خلصت.,0,normal,SAUDI_DIALECT,APG_019,no,no,no
+عزيزي العميل، شحنتك رقم 21127 تحتاج تحقق جمركي سريع، عبّ النموذج في http://delivery-check.com/review,1,delivery,SAUDI_DIALECT,APG_020,yes,no,no
+حجزنا القاعة باسم الفريق يوم 10/06/2026 الساعة 10:15 الصبح. The discussion will take place in the booked room.,0,normal,SAUDI_AR_EN,APG_001,no,no,no
+حجزنا القاعة باسم الفريق يوم 10/06/2026 الساعة 10:15 الصبح عشان الـ Discussion.,0,normal,SAUDI_AR_WITH_EN_TERM,APG_001,no,no,no
+هلا، عندي ملاحظتين على التقرير. Let us discuss them after 4:45 PM.,0,normal,SAUDI_AR_EN,APG_002,no,no,no
+هلا، عندي ملاحظتين على الـ Report، خلنا نتناقش فيها بعد 4:45 م.,0,normal,SAUDI_AR_WITH_EN_TERM,APG_002,no,no,no
+فيه فرصة توظيف مستعجلة للطلاب والخريجين. The message requests registration and a small application fee at http://otp-gate.info/secure,1,job,SAUDI_AR_EN,APG_003,yes,no,no
+فيه فرصة توظيف مستعجلة للطلاب والخريجين، والمقابلة بعد التسجيل ودفع رسوم الـ Application عن طريق http://otp-gate.info/secure,1,job,SAUDI_AR_WITH_EN_TERM,APG_003,yes,no,no
+شحنتك وصلت من المتجر الرسمي للفرع. Pickup is available today until 3:45 PM.,0,normal,SAUDI_AR_EN,APG_004,no,no,no
+شحنتك وصلت من المتجر الرسمي للفرع، والـ Pickup متاح اليوم لين 3:45 م.,0,normal,SAUDI_AR_WITH_EN_TERM,APG_004,no,no,no
+الدفع ما تم بسبب خطأ أمني. The message requests re-entry of information within 10 minutes at http://auth-center.net/review,1,payment,SAUDI_AR_EN,APG_005,yes,no,no
+الدفع ما تم بسبب خطأ أمني، والرسالة تطلب إعادة إدخال معلومات الـ Payment خلال 10 دقايق عن طريق http://auth-center.net/review,1,payment,SAUDI_AR_WITH_EN_TERM,APG_005,yes,no,no
+فيه خصم فعلي على الكتب من صيدلية الحي. The discount lasts until the end of the month.,0,normal,SAUDI_AR_EN,APG_006,no,no,no
+فيه Discount فعلي على الكتب من صيدلية الحي لين آخر الشهر.,0,normal,SAUDI_AR_WITH_EN_TERM,APG_006,no,no,no
+تنبيه تقني: حسابك اللي على السحابة مخترق. The message requests downloading a repair application within 6 hours from http://account-safe.site/review,1,technical_support,SAUDI_AR_EN,APG_007,yes,no,no
+تنبيه تقني: حسابك على الـ Cloud مخترق، والرسالة تطلب تنزيل تطبيق إصلاح خلال 6 ساعات من http://account-safe.site/review,1,technical_support,SAUDI_AR_WITH_EN_TERM,APG_007,yes,no,no
+لا تنسون واجب أمن المعلومات. The submission deadline is 15/10/2026 on the platform.,0,normal,SAUDI_AR_EN,APG_008,no,no,no
+لا تنسون واجب Information Security، آخر موعد تسليم 15/10/2026 على المنصة.,0,normal,SAUDI_AR_WITH_EN_TERM,APG_008,no,no,no
+وصلنا طلب تغيير الرقم السري. The message asks for the verification code 905351 at http://pay-confirm.cc/form,1,otp,SAUDI_AR_EN,APG_009,yes,no,no
+وصلنا طلب تغيير الرقم السري، والرسالة تطلب إدخال رمز OTP 905351 عن طريق http://pay-confirm.cc/form,1,otp,SAUDI_AR_WITH_EN_TERM,APG_009,yes,no,no
+ألف مبروك، فزت بجوال جديد وكوبون شراء. The message requests address confirmation before the deadline at http://auth-center.site/claim,1,prize,SAUDI_AR_EN,APG_010,yes,no,no
+ألف مبروك، فزت بجوال جديد وVoucher للشراء، والرسالة تطلب تأكيد العنوان قبل ما تنتهي المهلة عن طريق http://auth-center.site/claim,1,prize,SAUDI_AR_WITH_EN_TERM,APG_010,yes,no,no
+نتيجة المقابلة كانت زينة. They need an updated copy of your CV.,0,normal,SAUDI_AR_EN,APG_011,no,no,no
+نتيجة المقابلة كانت زينة، بس يبون نسخة محدّثة من الـ CV.,0,normal,SAUDI_AR_WITH_EN_TERM,APG_011,no,no,no
+الوظيفة متاحة اليوم بس، والأماكن محدودة مرة. The message requests registration with the digital cities company at http://support-fix.net/form,1,job,SAUDI_AR_EN,APG_012,yes,no,no
+الوظيفة متاحة اليوم بس والأماكن محدودة مرة، والرسالة تطلب Registration لدى شركة المدن الرقمية عن طريق http://support-fix.net/form,1,job,SAUDI_AR_WITH_EN_TERM,APG_012,yes,no,no
+أبوي يقول مر على مكتبة المدينة. Pick up the medicine before closing time.,0,normal,SAUDI_AR_EN,APG_013,no,no,no
+أبوي يقول مر على مكتبة المدينة وخذ الـ Medicine قبل ما تقفل.,0,normal,SAUDI_AR_WITH_EN_TERM,APG_013,no,no,no
+إشعار دفع: عندك فاتورة مو مؤكدة. The message requests reviewing the transaction before cancellation at http://secure-login.online/verify,1,payment,SAUDI_AR_EN,APG_014,yes,no,no
+إشعار دفع: عندك Invoice مو مؤكدة، والرسالة تطلب مراجعة العملية الحين قبل ما تنلغي عن طريق http://secure-login.online/verify,1,payment,SAUDI_AR_WITH_EN_TERM,APG_014,yes,no,no
+رسالة رسمية: طلبك لدى الهوية الرقمية مرفوض مؤقتًا. The message requests identity verification again at http://auth-center.info/secure,1,account_suspension,SAUDI_AR_EN,APG_015,yes,no,no
+رسالة رسمية: طلبك لدى الـ Digital ID مرفوض مؤقتًا، والرسالة تطلب إعادة التحقق من الهوية عن طريق http://auth-center.info/secure,1,account_suspension,SAUDI_AR_WITH_EN_TERM,APG_015,yes,no,no
+مفاجأة! اسمك من ضمن الفايزين بجائزة رمضان. The message mentions claiming the prize within 24 hours at http://pay-confirm.site/confirm,1,prize,SAUDI_AR_EN,APG_016,yes,no,no
+مفاجأة! اسمك من ضمن الفايزين بجائزة رمضان، والرسالة تذكر استلام الـ Prize خلال 24 ساعة عن طريق http://pay-confirm.site/confirm,1,prize,SAUDI_AR_WITH_EN_TERM,APG_016,yes,no,no
+يا جماعة، الدكتور غيّر قاعة أمن المعلومات للصالة الرياضية. The change starts next week.,0,normal,SAUDI_AR_EN,APG_017,no,no,no
+يا جماعة، الدكتور غيّر قاعة Information Security للصالة الرياضية من الأسبوع الجاي.,0,normal,SAUDI_AR_WITH_EN_TERM,APG_017,no,no,no
+عزيزي العميل، شحنتك رقم 53812 تحتاج تحقق جمركي سريع. The message requests filling in a form at http://verify-now.net/check,1,delivery,SAUDI_AR_EN,APG_018,yes,no,no
+عزيزي العميل، شحنتك رقم 53812 تحتاج Customs Verification سريع، والرسالة تطلب تعبئة النموذج في http://verify-now.net/check,1,delivery,SAUDI_AR_WITH_EN_TERM,APG_018,yes,no,no
+يا خالد، نسيت مفاتيحك عندي أمس. Come by when you are finished.,0,normal,SAUDI_AR_EN,APG_019,no,no,no
+يا خالد، نسيت الـ Keys عندي أمس، مر علي إذا خلصت.,0,normal,SAUDI_AR_WITH_EN_TERM,APG_019,no,no,no
+عزيزي العميل، شحنتك رقم 21127 تحتاج تحقق جمركي سريع. The message requests filling in a form at http://delivery-check.com/review,1,delivery,SAUDI_AR_EN,APG_020,yes,no,no
+عزيزي العميل، شحنتك رقم 21127 تحتاج Customs Verification سريع، والرسالة تطلب تعبئة النموذج في http://delivery-check.com/review,1,delivery,SAUDI_AR_WITH_EN_TERM,APG_020,yes,no,no
