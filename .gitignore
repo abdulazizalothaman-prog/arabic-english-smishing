@@ -20,3 +20,5 @@ apg_arabic_seven_patterns_clean*.csv
 balanced_test_predictions.csv
 misclassified.csv
 source_split.csv
+
+# Keep private data and generated artifacts local
