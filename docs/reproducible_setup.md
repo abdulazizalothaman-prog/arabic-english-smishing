@@ -23,3 +23,5 @@ Expected: 322 rows, 46 sources, 252/28/42 rows (36/4/6 sources), zero source ID 
 Configuration and environment are recorded in `results/metrics.json`; full predictions, source assignments, error rows and model remain private. `results/controls_metrics.json` and `results/multilingual_controls_results.csv` summarize the controlled tests. FAIL on positive cases is a documented baseline limitation, not a script execution error.
 
 The split uses fixed source-level stratification (10 holdout sources; then 6 test and 4 validation; random_state=42). This code removes the Colab state reuse branch and does not fit TF-IDF outside training. No links are visited and no external inference service is contacted.
+
+Use the specified dependencies to reproduce the baseline.
