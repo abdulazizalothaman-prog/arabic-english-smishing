@@ -9,3 +9,5 @@ Dataset sources: APG Arabic Phishing Guard (https://github.com/hashme-husban/APG
 Known bias: all 77 positive variants originate from APG and contain URLs; 49 legitimate variants contain URLs. Source and URL bias may contribute to failure on unfamiliar scenarios. The structured URL, EMAIL and PHONE fields are not used as model inputs. The text field can still contain these tokens.
 
 The private input, learned model, raw predictions and error text must not be publicly redistributed without authorization. The included 14 synthetic controls are separate from training and contain no active phishing URLs or real contact details. They are scenario checks, not a real-world benchmark.
+
+The dataset supports multilingual SMS classification.
