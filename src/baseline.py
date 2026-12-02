@@ -5,7 +5,6 @@ import time
 import hashlib
 import json
 import platform
-import sys
 from pathlib import Path
 import sklearn
 import numpy
@@ -24,13 +23,13 @@ from sklearn.metrics import (
 
 # 1. Load dataset
 ROOT = Path(__file__).resolve().parent.parent
-DATA = ROOT / "data/private/apg_arabic_seven_patterns_clean.csv"
+DATA = ROOT / "data/private/apg_seven_patterns_140rows_features.csv"
 RESULTS = ROOT / "results"
 MODELS = ROOT / "models"
 RESULTS.mkdir(exist_ok=True)
 MODELS.mkdir(exist_ok=True)
 if not DATA.is_file():
-    raise SystemExit("Place the authorized dataset at data/private/apg_arabic_seven_patterns_clean.csv")
+    raise SystemExit("Place the authorized dataset at data/private/apg_seven_patterns_140rows_features.csv")
 
 dataset_hash = hashlib.sha256(DATA.read_bytes()).hexdigest()
 print("Dataset SHA-256:", dataset_hash)
@@ -75,7 +74,7 @@ assert df.groupby("source_id")["label"].nunique().eq(1).all()
 
 groups = df[["source_id", "label"]].drop_duplicates()
 
-# Training: 36 original messages
+# Training: 10 original messages
 # Holdout: 10 original messages
 train, hold = train_test_split(
     groups,
@@ -263,23 +262,6 @@ metrics = {
                       "class_weight": "balanced", "threshold": 0.5}
 }
 
-# Optional unweighted multilingual reference for comparison.
-# Only class_weight changes; the balanced model remains the saved model.
-if "--compare" in sys.argv:
-    from sklearn.base import clone
-    standard = clone(model).set_params(logreg__class_weight=None)
-    standard.fit(X_train, y_train)
-    pred = standard.predict(X_test)
-    sp, sr, sf, _ = precision_recall_fscore_support(y_test, pred, average="binary", zero_division=0)
-    metrics["unweighted_reference"] = {
-        "training_accuracy": standard.score(X_train, y_train),
-        "validation_accuracy": standard.score(X_val, y_val),
-        "test_accuracy": accuracy_score(y_test, pred),
-        "phishing_precision": sp, "phishing_recall": sr, "phishing_f1": sf,
-        "confusion_matrix": confusion_matrix(y_test, pred, labels=[0, 1]).tolist()
-    }
-    print("\nUnweighted multilingual reference:", metrics["unweighted_reference"])
-
 (RESULTS / "metrics.json").write_text(json.dumps(metrics, indent=2), encoding="utf-8")
 pd.concat([train.assign(split="train"), val.assign(split="validation"), test.assign(split="test")]).to_csv(
     RESULTS / "source_split.csv", index=False
@@ -291,5 +273,3 @@ print(f"Prediction Time: {prediction_time:.6f} seconds")
 print(f"Average Time per SMS: {prediction_time / len(X_test) * 1000:.6f} ms")
 print(f"Model Size: {model_path.stat().st_size / 1024:.2f} KiB")
 print("Training Device: CPU")
-
-# Multilingual SMS classification pipeline
