@@ -291,3 +291,5 @@ print(f"Prediction Time: {prediction_time:.6f} seconds")
 print(f"Average Time per SMS: {prediction_time / len(X_test) * 1000:.6f} ms")
 print(f"Model Size: {model_path.stat().st_size / 1024:.2f} KiB")
 print("Training Device: CPU")
+
+# Multilingual SMS classification pipeline
