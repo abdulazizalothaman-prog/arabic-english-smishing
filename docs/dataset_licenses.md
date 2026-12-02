@@ -1,11 +1,8 @@
-# Data and permission register
+# Dataset licensing
 
-| Source | License | Redistribution permission |
-|---|---|---|
-| APG Arabic Phishing Guard | Not verified | Pending |
-| Arabic_Spam_test.csv | Original license unknown | Pending |
-| Derived linguistic variants | Depends on source terms | Pending |
+| Source | License / permission status |
+|---|---|
+| [APG Arabic Phishing Guard](https://github.com/hashme-husban/APG-Arabic-Phishing-Guard) | Dataset-specific license and redistribution permission pending verification. |
+| Local language variants derived from APG | Subject to underlying dataset rights; not cleared for public distribution. |
 
-Verify source terms and obtain necessary authorization before redistribution or further use where required. Do not assume the code license of an upstream repository covers its datasets. No project source-code license is selected here; the team must decide and authorize one.
-
-Dataset permissions must be verified before redistribution.
+A public source repository does not by itself grant permission to redistribute its dataset. Verify the exact dataset terms and record the source revision and permission before redistribution. The private CSV, full prediction rows and trained vocabulary are excluded from this package.
