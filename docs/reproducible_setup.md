@@ -1,4 +1,4 @@
-# Reproducible setup — A3
+# Reproducible setup
 
 Run all commands from the repository root. Install Python 3.13.5 and create a virtual environment:
 

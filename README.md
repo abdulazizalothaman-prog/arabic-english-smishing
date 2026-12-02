@@ -41,7 +41,7 @@ Place your authorized CSV at `data/private/apg_arabic_seven_patterns_clean.csv`.
 | Phishing F1 | 92.31% | 0.00% |
 | TN / FP / FN / TP | 35 / 0 / 1 / 6 | 7 / 0 / 7 / 0 |
 
-The 14 controls (TC05–TC18) are handcrafted scenario descriptions, not independently collected real-world phishing messages. Results are preliminary. Aggregate rerun evidence is in `evidence/a3/`.
+The 14 controls (TC05–TC18) are handcrafted scenario descriptions, not independently collected real-world phishing messages. Results are preliminary. Aggregate rerun evidence is in `evidence/baseline/`.
 
 ## Limitations
 
@@ -54,4 +54,3 @@ The 14 controls (TC05–TC18) are handcrafted scenario descriptions, not indepen
 
 Broader authorized data, word/character features, Arabic-aware preprocessing and robustness evaluation.
 
-CS299 — MEng Cybersecurity Capstone, 2026.

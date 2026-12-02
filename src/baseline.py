@@ -263,7 +263,7 @@ metrics = {
                       "class_weight": "balanced", "threshold": 0.5}
 }
 
-# Optional unweighted multilingual reference for the A3 comparison.
+# Optional unweighted multilingual reference for comparison.
 # Only class_weight changes; the balanced model remains the saved model.
 if "--compare" in sys.argv:
     from sklearn.base import clone
