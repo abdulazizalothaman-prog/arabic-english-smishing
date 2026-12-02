@@ -1,0 +1,93 @@
+{
+  "dataset_sha256": "31ef7483dea316f14ba64b7bdb6e6882fb75ae63cd0375f2eae10156d79a4866",
+  "rows": 322,
+  "sources": 46,
+  "class_counts": {
+    "0": 245,
+    "1": 77
+  },
+  "split_rows": {
+    "train": 252,
+    "validation": 28,
+    "test": 42
+  },
+  "split_sources": {
+    "train": 36,
+    "validation": 4,
+    "test": 6
+  },
+  "source_overlap": 0,
+  "training_accuracy": 1.0,
+  "validation_accuracy": 0.9642857142857143,
+  "test_accuracy": 0.9761904761904762,
+  "phishing_precision": 1.0,
+  "phishing_recall": 0.8571428571428571,
+  "phishing_f1": 0.9230769230769231,
+  "confusion_matrix": [
+    [
+      35,
+      0
+    ],
+    [
+      1,
+      6
+    ]
+  ],
+  "fpr": 0.0,
+  "fnr": 0.14285714285714285,
+  "accuracy_by_pattern": {
+    "AR_EN": 1.0,
+    "AR_WITH_EN_TERM": 1.0,
+    "EN_ONLY": 1.0,
+    "ORIGINAL": 1.0,
+    "SAUDI_AR_EN": 1.0,
+    "SAUDI_AR_WITH_EN_TERM": 1.0,
+    "SAUDI_DIALECT": 0.8333333333333334
+  },
+  "training_seconds": 0.01878085000001306,
+  "batch_prediction_seconds": 0.0017938660000140771,
+  "average_batch_ms_per_sms": 0.042711095238430405,
+  "model_size_bytes": 122612,
+  "environment": {
+    "os": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5",
+    "scikit-learn": "1.8.0",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "joblib": "1.5.3"
+  },
+  "configuration": {
+    "analyzer": "word",
+    "ngram_range": [
+      1,
+      2
+    ],
+    "max_features": 10000,
+    "lowercase": true,
+    "solver": "lbfgs",
+    "C": 1.0,
+    "max_iter": 1000,
+    "random_state": 42,
+    "class_weight": "balanced",
+    "threshold": 0.5
+  },
+  "unweighted_reference": {
+    "training_accuracy": 0.9801587301587301,
+    "validation_accuracy": 0.8214285714285714,
+    "test_accuracy": 0.8809523809523809,
+    "phishing_precision": 1.0,
+    "phishing_recall": 0.2857142857142857,
+    "phishing_f1": 0.4444444444444444,
+    "confusion_matrix": [
+      [
+        35,
+        0
+      ],
+      [
+        5,
+        2
+      ]
+    ]
+  }
+}
