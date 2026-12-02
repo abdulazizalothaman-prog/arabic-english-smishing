@@ -21,6 +21,7 @@ balanced_test_predictions.csv
 misclassified.csv
 source_split.csv
 
-# Keep private data and generated artifacts local
-
-# Exclude private data and generated artifacts
+apg_seven_patterns_140rows_features*.csv
+!data/private/README.md
+!models/README.md
+!results/README.md
