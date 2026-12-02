@@ -1,18 +1,18 @@
 {
-  "dataset_sha256": "31ef7483dea316f14ba64b7bdb6e6882fb75ae63cd0375f2eae10156d79a4866",
-  "rows": 322,
-  "sources": 46,
+  "dataset_sha256": "316ba18f17e22009eb88520cc22f173260b5711ea0ec90d2f8d780a0c5850a70",
+  "rows": 140,
+  "sources": 20,
   "class_counts": {
-    "0": 245,
-    "1": 77
+    "1": 77,
+    "0": 63
   },
   "split_rows": {
-    "train": 252,
+    "train": 70,
     "validation": 28,
     "test": 42
   },
   "split_sources": {
-    "train": 36,
+    "train": 10,
     "validation": 4,
     "test": 6
   },
@@ -20,34 +20,34 @@
   "training_accuracy": 1.0,
   "validation_accuracy": 0.9642857142857143,
   "test_accuracy": 0.9761904761904762,
-  "phishing_precision": 1.0,
-  "phishing_recall": 0.8571428571428571,
-  "phishing_f1": 0.9230769230769231,
+  "phishing_precision": 0.9545454545454546,
+  "phishing_recall": 1.0,
+  "phishing_f1": 0.9767441860465116,
   "confusion_matrix": [
     [
-      35,
-      0
+      20,
+      1
     ],
     [
-      1,
-      6
+      0,
+      21
     ]
   ],
-  "fpr": 0.0,
-  "fnr": 0.14285714285714285,
+  "fpr": 0.047619047619047616,
+  "fnr": 0.0,
   "accuracy_by_pattern": {
     "AR_EN": 1.0,
     "AR_WITH_EN_TERM": 1.0,
-    "EN_ONLY": 1.0,
+    "EN_ONLY": 0.8333333333333334,
     "ORIGINAL": 1.0,
     "SAUDI_AR_EN": 1.0,
     "SAUDI_AR_WITH_EN_TERM": 1.0,
-    "SAUDI_DIALECT": 0.8333333333333334
+    "SAUDI_DIALECT": 1.0
   },
-  "training_seconds": 0.01878085000001306,
-  "batch_prediction_seconds": 0.0017938660000140771,
-  "average_batch_ms_per_sms": 0.042711095238430405,
-  "model_size_bytes": 122612,
+  "training_seconds": 0.007018673000175113,
+  "batch_prediction_seconds": 0.001092825000114317,
+  "average_batch_ms_per_sms": 0.02601964285986469,
+  "model_size_bytes": 38004,
   "environment": {
     "os": "Linux-6.18.64-x86_64-with-glibc2.41",
     "python": "3.13.5",
@@ -71,23 +71,5 @@
     "random_state": 42,
     "class_weight": "balanced",
     "threshold": 0.5
-  },
-  "unweighted_reference": {
-    "training_accuracy": 0.9801587301587301,
-    "validation_accuracy": 0.8214285714285714,
-    "test_accuracy": 0.8809523809523809,
-    "phishing_precision": 1.0,
-    "phishing_recall": 0.2857142857142857,
-    "phishing_f1": 0.4444444444444444,
-    "confusion_matrix": [
-      [
-        35,
-        0
-      ],
-      [
-        5,
-        2
-      ]
-    ]
   }
 }

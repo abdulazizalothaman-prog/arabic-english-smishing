@@ -1,25 +1,25 @@
-Dataset SHA-256: 31ef7483dea316f14ba64b7bdb6e6882fb75ae63cd0375f2eae10156d79a4866
+Dataset SHA-256: 316ba18f17e22009eb88520cc22f173260b5711ea0ec90d2f8d780a0c5850a70
 Environment: Linux-6.18.64-x86_64-with-glibc2.41 Python 3.13.5
-Total messages: 322
-Original messages: 46
+Total messages: 140
+Original messages: 20
 
 Label distribution:
 label
-0    245
-1     77
+1    77
+0    63
 Name: count, dtype: int64
 
 Source ID overlap: 0
 No source-level data leakage detected
 
-Training messages: 252
+Training messages: 70
 Validation messages: 28
 Testing messages: 42
 
 Training label distribution:
 label
-0    189
-1     63
+1    42
+0    28
 Name: count, dtype: int64
 
 === MODEL CONFIGURATION ===
@@ -35,42 +35,40 @@ Testing Accuracy: 0.9761904761904762
 === CLASSIFICATION REPORT ===
               precision    recall  f1-score   support
 
-  Legitimate       0.97      1.00      0.99        35
-    Phishing       1.00      0.86      0.92         7
+  Legitimate       1.00      0.95      0.98        21
+    Phishing       0.95      1.00      0.98        21
 
     accuracy                           0.98        42
-   macro avg       0.99      0.93      0.95        42
+   macro avg       0.98      0.98      0.98        42
 weighted avg       0.98      0.98      0.98        42
 
 
 === CONFUSION MATRIX ===
-[[35  0]
- [ 1  6]]
-True Negative: 35
-False Positive: 0
-False Negative: 1
-True Positive: 6
-False Positive Rate: 0.0
-False Negative Rate: 0.14285714285714285
+[[20  1]
+ [ 0 21]]
+True Negative: 20
+False Positive: 1
+False Negative: 0
+True Positive: 21
+False Positive Rate: 0.047619047619047616
+False Negative Rate: 0.0
 
 === ACCURACY BY LANGUAGE PATTERN ===
 pattern
 AR_EN                    100.000000
 AR_WITH_EN_TERM          100.000000
-EN_ONLY                  100.000000
+EN_ONLY                   83.333333
 ORIGINAL                 100.000000
 SAUDI_AR_EN              100.000000
 SAUDI_AR_WITH_EN_TERM    100.000000
-SAUDI_DIALECT             83.333333
+SAUDI_DIALECT            100.000000
 Name: correct, dtype: float64
 
 Balanced model and results saved successfully.
 
-Unweighted multilingual reference: {'training_accuracy': 0.9801587301587301, 'validation_accuracy': 0.8214285714285714, 'test_accuracy': 0.8809523809523809, 'phishing_precision': 1.0, 'phishing_recall': 0.2857142857142857, 'phishing_f1': 0.4444444444444444, 'confusion_matrix': [[35, 0], [5, 2]]}
-
 === COMPUTATIONAL PERFORMANCE ===
-Training Time: 0.018781 seconds
-Prediction Time: 0.001794 seconds
-Average Time per SMS: 0.042711 ms
-Model Size: 119.74 KiB
+Training Time: 0.007019 seconds
+Prediction Time: 0.001093 seconds
+Average Time per SMS: 0.026020 ms
+Model Size: 37.11 KiB
 Training Device: CPU

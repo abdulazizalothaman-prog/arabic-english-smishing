@@ -1,39 +1,39 @@
 === MULTILINGUAL CONTROLLED TESTS ===
 test_id               pattern  label  prediction  phishing_score result
-   TC05               AR_ONLY      0           0        0.286212   PASS
-   TC06               AR_ONLY      1           0        0.388324   FAIL
-   TC07               EN_ONLY      0           0        0.313451   PASS
-   TC08               EN_ONLY      1           0        0.432238   FAIL
-   TC09                 AR_EN      0           0        0.310682   PASS
-   TC10                 AR_EN      1           0        0.329459   FAIL
-   TC11       AR_WITH_EN_TERM      0           0        0.349877   PASS
-   TC12       AR_WITH_EN_TERM      1           0        0.362146   FAIL
-   TC13         SAUDI_DIALECT      0           0        0.382868   PASS
-   TC14         SAUDI_DIALECT      1           0        0.433852   FAIL
-   TC15           SAUDI_AR_EN      0           0        0.337277   PASS
-   TC16           SAUDI_AR_EN      1           0        0.370772   FAIL
-   TC17 SAUDI_AR_WITH_EN_TERM      0           0        0.300830   PASS
-   TC18 SAUDI_AR_WITH_EN_TERM      1           0        0.348947   FAIL
+   TC05               AR_ONLY      0           0        0.474259   PASS
+   TC06               AR_ONLY      1           1        0.504163   PASS
+   TC07               EN_ONLY      0           0        0.489076   PASS
+   TC08               EN_ONLY      1           1        0.546147   PASS
+   TC09                 AR_EN      0           1        0.532189   FAIL
+   TC10                 AR_EN      1           1        0.525947   PASS
+   TC11       AR_WITH_EN_TERM      0           1        0.547476   FAIL
+   TC12       AR_WITH_EN_TERM      1           1        0.549674   PASS
+   TC13         SAUDI_DIALECT      0           0        0.465333   PASS
+   TC14         SAUDI_DIALECT      1           0        0.447492   FAIL
+   TC15           SAUDI_AR_EN      0           0        0.490116   PASS
+   TC16           SAUDI_AR_EN      1           1        0.511462   PASS
+   TC17 SAUDI_AR_WITH_EN_TERM      0           1        0.544453   FAIL
+   TC18 SAUDI_AR_WITH_EN_TERM      1           1        0.549674   PASS
               precision    recall  f1-score   support
 
-  Legitimate       0.50      1.00      0.67         7
-    Phishing       0.00      0.00      0.00         7
+  Legitimate       0.80      0.57      0.67         7
+    Phishing       0.67      0.86      0.75         7
 
-    accuracy                           0.50        14
-   macro avg       0.25      0.50      0.33        14
-weighted avg       0.25      0.50      0.33        14
+    accuracy                           0.71        14
+   macro avg       0.73      0.71      0.71        14
+weighted avg       0.73      0.71      0.71        14
 
-Confusion matrix: [[7 0]
- [7 0]]
-Accuracy: 0.5
-Phishing recall: 0.0
+Confusion matrix: [[4 3]
+ [1 6]]
+Accuracy: 0.7142857142857143
+Phishing recall: 0.8571428571428571
 Accuracy by pattern:
 pattern
-AR_EN                    50.0
-AR_ONLY                  50.0
-AR_WITH_EN_TERM          50.0
-EN_ONLY                  50.0
-SAUDI_AR_EN              50.0
-SAUDI_AR_WITH_EN_TERM    50.0
-SAUDI_DIALECT            50.0
+AR_EN                     50.0
+AR_ONLY                  100.0
+AR_WITH_EN_TERM           50.0
+EN_ONLY                  100.0
+SAUDI_AR_EN              100.0
+SAUDI_AR_WITH_EN_TERM     50.0
+SAUDI_DIALECT             50.0
 Name: correct, dtype: float64
